@@ -1,0 +1,31 @@
+{
+ "sheet": "R-102",
+ "plan_sf": {
+  "Roof A": 46279,
+  "Roof B": 12345
+ },
+ "counts": {
+  "Roof A": {
+   "drain": 6,
+   "overflow_drain": 6,
+   "curb": 2,
+   "pipe": 4,
+   "hatch": 1
+  },
+  "Roof B": {
+   "drain": 2,
+   "pipe": 3
+  }
+ },
+ "lengths": {
+  "Roof A": {
+   "coping_lf": 801.3
+  },
+  "Roof B": {
+   "gutter_lf": 128.0,
+   "edge_lf": 96.4,
+   "coping_lf": 128.0,
+   "wall_flash_lf": 96.4
+  }
+ }
+}

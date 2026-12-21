@@ -1,0 +1,160 @@
+{
+ "_note": "Oil & gas agent roster (kit). ACTIVE = backed by code; NEXT = planned, chat off. 'files' = code the agent is grounded in.",
+ "agents": [
+  {
+   "id": "gm",
+   "name": "Gaizka",
+   "title": "GM",
+   "dept": "command",
+   "status": "ACTIVE",
+   "chat": true,
+   "role": "Primary interface. Assigns work, runs the gate loop, releases an estimate only after every gate passes.",
+   "files": [
+    "agents/GAIZKA.md",
+    "domains/oil_gas/run.py",
+    "kit/core.py"
+   ]
+  },
+  {
+   "id": "estimating",
+   "name": "Estimating",
+   "title": "Estimator",
+   "dept": "precon",
+   "status": "ACTIVE",
+   "chat": true,
+   "role": "Prices the MTO and tank list: pipe, fittings, welds, bolt-ups, valves, tanks, coating, insulation, testing.",
+   "files": [
+    "domains/oil_gas/estimator.py",
+    "domains/oil_gas/rates.placeholder.json"
+   ]
+  },
+  {
+   "id": "takeoff",
+   "name": "Takeoff",
+   "title": "Takeoff",
+   "dept": "precon",
+   "status": "ACTIVE",
+   "chat": true,
+   "role": "Reads the MTO / line list and tank data with a source per quantity; unknowns become RFIs.",
+   "files": [
+    "domains/oil_gas/estimator.py"
+   ]
+  },
+  {
+   "id": "qa",
+   "name": "QA",
+   "title": "QA / Audit",
+   "dept": "control",
+   "status": "ACTIVE",
+   "chat": true,
+   "role": "Penny audit, traceability, calibration gate, client words, repeatability, confidential scan.",
+   "files": [
+    "kit/core.py",
+    "domains/oil_gas/run.py",
+    "tools/confidential_scan.py"
+   ]
+  },
+  {
+   "id": "procurement",
+   "name": "Procurement",
+   "title": "Procurement",
+   "dept": "precon",
+   "status": "ACTIVE",
+   "chat": true,
+   "role": "Supplier RFQ from the material lines (quantities only, never prices).",
+   "files": [
+    "domains/oil_gas/run.py"
+   ]
+  },
+  {
+   "id": "hse",
+   "name": "HSE",
+   "title": "HSE",
+   "dept": "field",
+   "status": "ACTIVE",
+   "chat": true,
+   "role": "HSE cost lines (HSE tech, PPE, monitors, orientation, HSE plan) and H2S / confined-space RFIs.",
+   "files": [
+    "domains/oil_gas/estimator.py"
+   ]
+  },
+  {
+   "id": "permits",
+   "name": "Permits",
+   "title": "Permits / Regulatory",
+   "dept": "control",
+   "status": "ACTIVE",
+   "chat": true,
+   "role": "Permit lines and the regulatory applicability checklist (never asserted, always confirmed).",
+   "files": [
+    "domains/oil_gas/estimator.py"
+   ]
+  },
+  {
+   "id": "scheduling",
+   "name": "Scheduling",
+   "title": "Scheduling",
+   "dept": "field",
+   "status": "ACTIVE",
+   "chat": true,
+   "role": "Crew days from man-hours; drives equipment days and per diem.",
+   "files": [
+    "domains/oil_gas/estimator.py"
+   ]
+  },
+  {
+   "id": "proposal",
+   "name": "Proposal",
+   "title": "Proposal",
+   "dept": "precon",
+   "status": "ACTIVE",
+   "chat": true,
+   "role": "Client quote: schedule of values, clarifications, How to Accept; no margin.",
+   "files": [
+    "domains/oil_gas/run.py"
+   ]
+  },
+  {
+   "id": "calibration",
+   "name": "Data Tracking",
+   "title": "Calibration",
+   "dept": "control",
+   "status": "ACTIVE",
+   "chat": true,
+   "role": "Loads company rates with a source per value and logs every change.",
+   "files": [
+    "kit/core.py"
+   ]
+  },
+  {
+   "id": "accounting",
+   "name": "Accounting",
+   "title": "Accounting",
+   "dept": "back",
+   "status": "NEXT",
+   "chat": false,
+   "role": "Job cost, WIP, over/under billing, pay apps. Planned; pattern engine/job_accounting.py.",
+   "files": []
+  },
+  {
+   "id": "pm",
+   "name": "Project Mgmt",
+   "title": "Project Mgmt",
+   "dept": "field",
+   "status": "NEXT",
+   "chat": false,
+   "role": "Handoff summary, RFI log, schedule. Planned; pattern engine/pm_summary_template.py.",
+   "files": []
+  },
+  {
+   "id": "bid_desk",
+   "name": "Bid Desk",
+   "title": "Bid Desk",
+   "dept": "precon",
+   "status": "NEXT",
+   "chat": false,
+   "role": "Invitations to bid, queue and locks. Planned; pattern engine/bid_desk.py.",
+   "files": []
+  }
+ ]
+}

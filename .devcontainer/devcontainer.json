@@ -1,0 +1,17 @@
+{
+  "name": "AI Estimating Engine (starter kit)",
+  "image": "mcr.microsoft.com/devcontainers/python:3.13",
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": { "version": "22" }
+  },
+  "postCreateCommand": "bash .devcontainer/setup.sh",
+  "postStartCommand": "bash .devcontainer/start-office.sh",
+  "forwardPorts": [3000],
+  "portsAttributes": {
+    "3000": { "label": "AI Office", "onAutoForward": "openBrowser" }
+  },
+  "customizations": {
+    "codespaces": { "openFiles": ["START-HERE.md"] }
+  },
+  "hostRequirements": { "cpus": 2 }
+}

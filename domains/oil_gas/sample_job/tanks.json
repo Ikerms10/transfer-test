@@ -1,0 +1,8 @@
+{
+  "_note": "TRAINING SAMPLE tank list. Dimensions are made up.",
+  "tanks": [
+    {"tag": "T-201", "type": "shop", "bbl": 400, "qty": 2, "coat_external": true, "source": "Tank schedule T-1 (training sample)"},
+    {"tag": "T-301", "type": "field", "diameter_ft": 30, "height_ft": 40, "shell_in": 0.25, "bottom_in": 0.25,
+     "roof_in": 0.1875, "qty": 1, "coat_external": true, "coat_internal_bottom": true, "source": "Tank data sheet TDS-301 (training sample)"}
+  ]
+}

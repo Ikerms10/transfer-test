@@ -1,0 +1,6 @@
+.runtime/
+dist/
+node_modules/
+public/build/
+brain/private/
+e2e-shots/

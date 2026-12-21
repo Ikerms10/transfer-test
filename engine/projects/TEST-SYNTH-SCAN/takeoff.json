@@ -1,0 +1,930 @@
+{
+ "version": "takeoff_run 1.9",
+ "name": "TEST-SYNTH-SCAN",
+ "slug": "TEST-SYNTH-Warehouse",
+ "files": [
+  "R-101-scanned.pdf"
+ ],
+ "read_order": [
+  {
+   "seq": 1,
+   "step": "1 Roof plan",
+   "file": "R-101-scanned.pdf",
+   "page": 1,
+   "sheet": "R-101"
+  }
+ ],
+ "superseded": [],
+ "sections": [
+  {
+   "name": "Roof A",
+   "plan_sf": {
+    "value": 28800,
+    "unit": "sf",
+    "basis": "text",
+    "sources": [
+     {
+      "file": "R-101-scanned.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       574.3,
+       438.0,
+       783.4,
+       456.2
+      ],
+      "evidence": "ROOF AREA A \u2014 28,800 SF",
+      "ocr_conf": 81.0,
+      "raster": true
+     }
+    ],
+    "note": "printed tag read by OCR - drawn geometry not measurable on a scan - FIELD-VERIFY",
+    "conf": "medium"
+   },
+   "slope": {
+    "value": 0.25,
+    "unit": "in/12",
+    "basis": "text",
+    "sources": [
+     {
+      "file": "R-101-scanned.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       634.1,
+       458.6,
+       750.2,
+       471.4
+      ],
+      "evidence": "1/4\" PER FOOT",
+      "ocr_conf": 96.0,
+      "raster": true
+     }
+    ],
+    "note": "",
+    "conf": "medium"
+   },
+   "system": {
+    "value": "TPO-60-FA",
+    "unit": null,
+    "basis": "text",
+    "sources": [
+     {
+      "file": "R-101-scanned.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       1242.2,
+       938.2,
+       1467.8,
+       951.4
+      ],
+      "evidence": "60 MIL TPO FULLY ADHERED",
+      "ocr_conf": 95.0,
+      "raster": true
+     }
+    ],
+    "note": "",
+    "conf": "medium"
+   },
+   "deck": {
+    "value": "steel deck",
+    "unit": null,
+    "basis": "text",
+    "sources": [
+     {
+      "file": "R-101-scanned.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       912.0,
+       941.3,
+       1016.4,
+       953.8
+      ],
+      "evidence": "STEEL DECK",
+      "ocr_conf": 95.0,
+      "raster": true
+     }
+    ],
+    "note": "",
+    "conf": "medium"
+   },
+   "insulation": {
+    "value": "tapered polyiso R-25 min",
+    "unit": null,
+    "basis": "text",
+    "sources": [
+     {
+      "file": "R-101-scanned.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       322.6,
+       964.6,
+       519.1,
+       978.2
+      ],
+      "evidence": "TAPERED POLYISO, R-25",
+      "ocr_conf": 91.0,
+      "raster": true
+     }
+    ],
+    "note": "",
+    "conf": "medium"
+   },
+   "tapered": {
+    "value": true,
+    "unit": null,
+    "basis": "text",
+    "sources": [
+     {
+      "file": "R-101-scanned.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       322.6,
+       964.6,
+       519.1,
+       978.2
+      ],
+      "evidence": "TAPERED POLYISO, R-25",
+      "ocr_conf": 91.0,
+      "raster": true
+     }
+    ],
+    "note": "",
+    "conf": "medium"
+   },
+   "coverboard": {
+    "value": true,
+    "unit": null,
+    "basis": "text",
+    "sources": [
+     {
+      "file": "R-101-scanned.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       145.4,
+       966.2,
+       265.9,
+       978.7
+      ],
+      "evidence": "COVER BOARD",
+      "ocr_conf": 96.0,
+      "raster": true
+     }
+    ],
+    "note": "",
+    "conf": "medium"
+   },
+   "tearoff": {
+    "value": "bur_gravel",
+    "unit": null,
+    "basis": "text",
+    "sources": [
+     {
+      "file": "R-101-scanned.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       502.6,
+       942.5,
+       855.4,
+       956.4
+      ],
+      "evidence": "TWO LAYERS BUILT-UP ROOF WITH GRAVEL",
+      "ocr_conf": 95.0,
+      "raster": true
+     }
+    ],
+    "note": "",
+    "conf": "medium"
+   },
+   "tearoff_layers": {
+    "value": 2,
+    "unit": "layers",
+    "basis": "text",
+    "sources": [
+     {
+      "file": "R-101-scanned.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       502.6,
+       942.5,
+       855.4,
+       956.4
+      ],
+      "evidence": "TWO LAYERS BUILT-UP ROOF WITH GRAVEL",
+      "ocr_conf": 95.0,
+      "raster": true
+     }
+    ],
+    "note": "",
+    "conf": "medium"
+   },
+   "insul_avg_in": {
+    "value": 4.5,
+    "unit": "in",
+    "basis": "estimator_input",
+    "sources": [
+     {
+      "file": "project.py",
+      "sheet": "ESTIMATOR INPUT",
+      "page": null,
+      "bbox": null,
+      "evidence": "insul_avg_in in base project.py (thickness not dimensioned on drawings)"
+     }
+    ],
+    "note": "",
+    "conf": null
+   }
+  },
+  {
+   "name": "Roof B",
+   "plan_sf": {
+    "value": 7680,
+    "unit": "sf",
+    "basis": "text",
+    "sources": [
+     {
+      "file": "R-101-scanned.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       1546.6,
+       468.2,
+       1748.2,
+       482.2
+      ],
+      "evidence": "ROOF AREA B \u2014 7,680 SF",
+      "ocr_conf": 92.0,
+      "raster": true
+     }
+    ],
+    "note": "printed tag read by OCR - drawn geometry not measurable on a scan - FIELD-VERIFY",
+    "conf": "medium"
+   },
+   "slope": {
+    "value": 0.25,
+    "unit": "in/12",
+    "basis": "text",
+    "sources": [
+     {
+      "file": "R-101-scanned.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       634.1,
+       458.6,
+       750.2,
+       471.4
+      ],
+      "evidence": "1/4\" PER FOOT",
+      "ocr_conf": 96.0,
+      "raster": true
+     }
+    ],
+    "note": "",
+    "conf": "medium"
+   },
+   "system": {
+    "value": "TPO-60-FA",
+    "unit": null,
+    "basis": "text",
+    "sources": [
+     {
+      "file": "R-101-scanned.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       1242.2,
+       938.2,
+       1467.8,
+       951.4
+      ],
+      "evidence": "60 MIL TPO FULLY ADHERED",
+      "ocr_conf": 95.0,
+      "raster": true
+     }
+    ],
+    "note": "",
+    "conf": "medium"
+   },
+   "deck": {
+    "value": "steel deck",
+    "unit": null,
+    "basis": "text",
+    "sources": [
+     {
+      "file": "R-101-scanned.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       912.0,
+       941.3,
+       1016.4,
+       953.8
+      ],
+      "evidence": "STEEL DECK",
+      "ocr_conf": 95.0,
+      "raster": true
+     }
+    ],
+    "note": "",
+    "conf": "medium"
+   },
+   "insulation": {
+    "value": "tapered polyiso R-25 min",
+    "unit": null,
+    "basis": "text",
+    "sources": [
+     {
+      "file": "R-101-scanned.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       322.6,
+       964.6,
+       519.1,
+       978.2
+      ],
+      "evidence": "TAPERED POLYISO, R-25",
+      "ocr_conf": 91.0,
+      "raster": true
+     }
+    ],
+    "note": "",
+    "conf": "medium"
+   },
+   "tapered": {
+    "value": true,
+    "unit": null,
+    "basis": "text",
+    "sources": [
+     {
+      "file": "R-101-scanned.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       322.6,
+       964.6,
+       519.1,
+       978.2
+      ],
+      "evidence": "TAPERED POLYISO, R-25",
+      "ocr_conf": 91.0,
+      "raster": true
+     }
+    ],
+    "note": "",
+    "conf": "medium"
+   },
+   "coverboard": {
+    "value": true,
+    "unit": null,
+    "basis": "text",
+    "sources": [
+     {
+      "file": "R-101-scanned.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       145.4,
+       966.2,
+       265.9,
+       978.7
+      ],
+      "evidence": "COVER BOARD",
+      "ocr_conf": 96.0,
+      "raster": true
+     }
+    ],
+    "note": "",
+    "conf": "medium"
+   },
+   "tearoff": {
+    "value": "bur_gravel",
+    "unit": null,
+    "basis": "text",
+    "sources": [
+     {
+      "file": "R-101-scanned.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       502.6,
+       942.5,
+       855.4,
+       956.4
+      ],
+      "evidence": "TWO LAYERS BUILT-UP ROOF WITH GRAVEL",
+      "ocr_conf": 95.0,
+      "raster": true
+     }
+    ],
+    "note": "",
+    "conf": "medium"
+   },
+   "tearoff_layers": {
+    "value": 2,
+    "unit": "layers",
+    "basis": "text",
+    "sources": [
+     {
+      "file": "R-101-scanned.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       502.6,
+       942.5,
+       855.4,
+       956.4
+      ],
+      "evidence": "TWO LAYERS BUILT-UP ROOF WITH GRAVEL",
+      "ocr_conf": 95.0,
+      "raster": true
+     }
+    ],
+    "note": "",
+    "conf": "medium"
+   },
+   "insul_avg_in": {
+    "value": 4.5,
+    "unit": "in",
+    "basis": "estimator_input",
+    "sources": [
+     {
+      "file": "project.py",
+      "sheet": "ESTIMATOR INPUT",
+      "page": null,
+      "bbox": null,
+      "evidence": "insul_avg_in in base project.py (thickness not dimensioned on drawings)"
+     }
+    ],
+    "note": "",
+    "conf": null
+   }
+  }
+ ],
+ "job": {},
+ "estimator_inputs": {
+  "crews": {
+   "value": 2,
+   "unit": null,
+   "basis": "estimator_input",
+   "sources": [
+    {
+     "file": "project.py",
+     "sheet": "ESTIMATOR INPUT",
+     "page": null,
+     "bbox": null,
+     "evidence": "crews in base project.py"
+    }
+   ],
+   "note": "",
+   "conf": null
+  },
+  "crane_days": {
+   "value": 4,
+   "unit": null,
+   "basis": "estimator_input",
+   "sources": [
+    {
+     "file": "project.py",
+     "sheet": "ESTIMATOR INPUT",
+     "page": null,
+     "bbox": null,
+     "evidence": "crane_days in base project.py"
+    }
+   ],
+   "note": "",
+   "conf": null
+  },
+  "hvhz": {
+   "value": false,
+   "unit": null,
+   "basis": "estimator_input",
+   "sources": [
+    {
+     "file": "project.py",
+     "sheet": "ESTIMATOR INPUT",
+     "page": null,
+     "bbox": null,
+     "evidence": "hvhz in base project.py"
+    }
+   ],
+   "note": "",
+   "conf": null
+  },
+  "bond": {
+   "value": false,
+   "unit": null,
+   "basis": "estimator_input",
+   "sources": [
+    {
+     "file": "project.py",
+     "sheet": "ESTIMATOR INPUT",
+     "page": null,
+     "bbox": null,
+     "evidence": "bond in base project.py"
+    }
+   ],
+   "note": "",
+   "conf": null
+  },
+  "warranty_years": {
+   "value": 20,
+   "unit": null,
+   "basis": "estimator_input",
+   "sources": [
+    {
+     "file": "project.py",
+     "sheet": "ESTIMATOR INPUT",
+     "page": null,
+     "bbox": null,
+     "evidence": "warranty_years in base project.py"
+    }
+   ],
+   "note": "",
+   "conf": null
+  }
+ },
+ "facts": {
+  "roof_area": [
+   {
+    "value": "28,800",
+    "file": "R-101-scanned.pdf",
+    "sheet": "R-101",
+    "page": 1,
+    "bbox": [
+     574.3,
+     438.0,
+     783.4,
+     456.2
+    ],
+    "evidence": "28,800 SF",
+    "ocr_conf": 81.0,
+    "raster": true
+   },
+   {
+    "value": "7,680",
+    "file": "R-101-scanned.pdf",
+    "sheet": "R-101",
+    "page": 1,
+    "bbox": [
+     1546.6,
+     468.2,
+     1748.2,
+     482.2
+    ],
+    "evidence": "7,680 SF",
+    "ocr_conf": 92.0,
+    "raster": true
+   }
+  ],
+  "slope": [
+   {
+    "value": "1/4\" PER FOOT",
+    "file": "R-101-scanned.pdf",
+    "sheet": "R-101",
+    "page": 1,
+    "bbox": [
+     574.1,
+     457.7,
+     841.4,
+     473.8
+    ],
+    "evidence": "1/4\" PER FOOT",
+    "ocr_conf": 94.0,
+    "raster": true
+   }
+  ],
+  "scale": [
+   {
+    "value": "1/16\" = 1'-0\"",
+    "file": "R-101-scanned.pdf",
+    "sheet": "R-101",
+    "page": 1,
+    "bbox": [
+     68.2,
+     54.2,
+     623.0,
+     79.2
+    ],
+    "evidence": "SCALE: 1/16\" = 1'-0\"",
+    "ocr_conf": 56.0,
+    "raster": true
+   }
+  ],
+  "deck": [
+   {
+    "value": "STEEL",
+    "file": "R-101-scanned.pdf",
+    "sheet": "R-101",
+    "page": 1,
+    "bbox": [
+     145.4,
+     937.2,
+     1580.9,
+     959.0
+    ],
+    "evidence": "STEEL DECK",
+    "ocr_conf": 91.0,
+    "raster": true
+   }
+  ],
+  "existing_system": [
+   {
+    "value": "BUILT-UP",
+    "file": "R-101-scanned.pdf",
+    "sheet": "R-101",
+    "page": 1,
+    "bbox": [
+     145.4,
+     937.2,
+     1580.9,
+     959.0
+    ],
+    "evidence": "EXISTING ROOF: TWO LAYERS BUILT-UP",
+    "ocr_conf": 91.0,
+    "raster": true
+   }
+  ],
+  "new_system": [
+   {
+    "value": "BUILT-UP",
+    "file": "R-101-scanned.pdf",
+    "sheet": "R-101",
+    "page": 1,
+    "bbox": [
+     145.4,
+     937.2,
+     1580.9,
+     959.0
+    ],
+    "evidence": "BUILT-UP",
+    "ocr_conf": 91.0,
+    "raster": true
+   },
+   {
+    "value": "60 MIL TPO",
+    "file": "R-101-scanned.pdf",
+    "sheet": "R-101",
+    "page": 1,
+    "bbox": [
+     145.4,
+     937.2,
+     1580.9,
+     959.0
+    ],
+    "evidence": "60 MIL TPO",
+    "ocr_conf": 91.0,
+    "raster": true
+   }
+  ],
+  "attachment": [
+   {
+    "value": "FULLY ADHERED",
+    "file": "R-101-scanned.pdf",
+    "sheet": "R-101",
+    "page": 1,
+    "bbox": [
+     145.4,
+     937.2,
+     1580.9,
+     959.0
+    ],
+    "evidence": "FULLY ADHERED",
+    "ocr_conf": 91.0,
+    "raster": true
+   }
+  ],
+  "insulation": [
+   {
+    "value": "COVER BOARD",
+    "file": "R-101-scanned.pdf",
+    "sheet": "R-101",
+    "page": 1,
+    "bbox": [
+     145.4,
+     957.4,
+     1552.8,
+     978.7
+    ],
+    "evidence": "COVER BOARD",
+    "ocr_conf": 90.0,
+    "raster": true
+   },
+   {
+    "value": "TAPERED POLYISO",
+    "file": "R-101-scanned.pdf",
+    "sheet": "R-101",
+    "page": 1,
+    "bbox": [
+     145.4,
+     957.4,
+     1552.8,
+     978.7
+    ],
+    "evidence": "TAPERED POLYISO",
+    "ocr_conf": 90.0,
+    "raster": true
+   }
+  ],
+  "r_value": [
+   {
+    "value": "25",
+    "file": "R-101-scanned.pdf",
+    "sheet": "R-101",
+    "page": 1,
+    "bbox": [
+     145.4,
+     957.4,
+     1552.8,
+     978.7
+    ],
+    "evidence": "R-25",
+    "ocr_conf": 90.0,
+    "raster": true
+   }
+  ],
+  "layers": [
+   {
+    "value": "TWO",
+    "file": "R-101-scanned.pdf",
+    "sheet": "R-101",
+    "page": 1,
+    "bbox": [
+     145.4,
+     937.2,
+     1580.9,
+     959.0
+    ],
+    "evidence": "TWO LAYERS",
+    "ocr_conf": 91.0,
+    "raster": true
+   }
+  ],
+  "manufacturer": [
+   {
+    "value": "CARLISLE",
+    "file": "R-101-scanned.pdf",
+    "sheet": "R-101",
+    "page": 1,
+    "bbox": [
+     145.4,
+     957.4,
+     1552.8,
+     978.7
+    ],
+    "evidence": "CARLISLE",
+    "ocr_conf": 90.0,
+    "raster": true
+   },
+   {
+    "value": "GAF",
+    "file": "R-101-scanned.pdf",
+    "sheet": "R-101",
+    "page": 1,
+    "bbox": [
+     145.4,
+     957.4,
+     1552.8,
+     978.7
+    ],
+    "evidence": "GAF",
+    "ocr_conf": 90.0,
+    "raster": true
+   }
+  ],
+  "warranty": [
+   {
+    "value": "20",
+    "file": "R-101-scanned.pdf",
+    "sheet": "R-101",
+    "page": 1,
+    "bbox": [
+     145.4,
+     957.4,
+     1552.8,
+     978.7
+    ],
+    "evidence": "20 YEAR NDL WARRANTY",
+    "ocr_conf": 90.0,
+    "raster": true
+   }
+  ],
+  "wind_code": [
+   {
+    "value": "ASCE 7-22",
+    "file": "R-101-scanned.pdf",
+    "sheet": "R-101",
+    "page": 1,
+    "bbox": [
+     145.4,
+     957.4,
+     1552.8,
+     978.7
+    ],
+    "evidence": "ASCE 7-22",
+    "ocr_conf": 90.0,
+    "raster": true
+   }
+  ],
+  "exposure": [
+   {
+    "value": "C",
+    "file": "R-101-scanned.pdf",
+    "sheet": "R-101",
+    "page": 1,
+    "bbox": [
+     145.7,
+     977.3,
+     1520.4,
+     999.4
+    ],
+    "evidence": "EXPOSURE C",
+    "ocr_conf": 91.0,
+    "raster": true
+   }
+  ],
+  "risk_category": [
+   {
+    "value": "II",
+    "file": "R-101-scanned.pdf",
+    "sheet": "R-101",
+    "page": 1,
+    "bbox": [
+     145.7,
+     977.3,
+     1520.4,
+     999.4
+    ],
+    "evidence": "RISK CATEGORY II",
+    "ocr_conf": 91.0,
+    "raster": true
+   }
+  ],
+  "fl_approval": [
+   {
+    "value": "FLORIDA PRODUCT APPROVAL",
+    "file": "R-101-scanned.pdf",
+    "sheet": "R-101",
+    "page": 1,
+    "bbox": [
+     145.7,
+     977.3,
+     1520.4,
+     999.4
+    ],
+    "evidence": "FLORIDA PRODUCT APPROVAL",
+    "ocr_conf": 91.0,
+    "raster": true
+   }
+  ],
+  "asbestos": [
+   {
+    "value": "ASBESTOS",
+    "file": "R-101-scanned.pdf",
+    "sheet": "R-101",
+    "page": 1,
+    "bbox": [
+     145.7,
+     977.3,
+     1520.4,
+     999.4
+    ],
+    "evidence": "ASBESTOS",
+    "ocr_conf": 91.0,
+    "raster": true
+   }
+  ]
+ },
+ "rfis": [
+  "Roof A: scanned plan - area 28,800 SF is the printed tag (OCR); drawn outline could not be measured - field-verify or provide the CAD/vector PDF",
+  "Roof B: scanned plan - area 7,680 SF is the printed tag (OCR); drawn outline could not be measured - field-verify or provide the CAD/vector PDF",
+  "Printed count 'RD (ROOF DRAIN) TYP. 6' on R-101 @[285, 297, 479, 313] could not be assigned to a roof (no measurable outline - scanned plan)",
+  "Printed count 'OD OVERFLOW DRAIN TYP. 6' on R-101 @[494, 295, 725, 309] could not be assigned to a roof (no measurable outline - scanned plan)",
+  "Printed tag 'RTU-1 ON CURB' on R-101 @[864, 654, 991, 666] could not be assigned to a roof (no measurable outline - scanned plan)",
+  "Printed tag 'RTU-2 ON CURB' on R-101 @[1007, 653, 1133, 665] could not be assigned to a roof (no measurable outline - scanned plan)",
+  "Printed tag 'ROOF HATCH' on R-101 @[1149, 642, 1256, 664] could not be assigned to a roof (no measurable outline - scanned plan)",
+  "Roof A - confirm quantity or 'none': edge_lf (not shown); coping_lf (not shown); gutter_lf (not shown); wall_flash_lf (not shown); drain (not shown); scupper (not shown); curb (not shown); pipe (not shown)",
+  "Roof B - confirm quantity or 'none': edge_lf (not shown); coping_lf (not shown); gutter_lf (not shown); wall_flash_lf (not shown); drain (not shown); scupper (not shown); curb (not shown); pipe (not shown)",
+  "No roof details sheets found in the set - provide or confirm not applicable",
+  "No structural deck sheets found in the set - provide or confirm not applicable",
+  "No mep roof items sheets found in the set - provide or confirm not applicable",
+  "No div 07 specs sheets found in the set - provide or confirm not applicable",
+  "No div 01 specs sheets found in the set - provide or confirm not applicable"
+ ],
+ "hold": null,
+ "source_check": {
+  "values": 20,
+  "unsourced": [],
+  "no_confidence": [],
+  "pass": true
+ },
+ "comparison": null
+}

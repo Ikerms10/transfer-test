@@ -1,0 +1,17 @@
+{
+ "at": "2026-01-01",
+ "work": {
+  "job": "TEST Synthetic Warehouse",
+  "slug": "TEST-SYNTH",
+  "release": "BID-2026-01-01",
+  "engine": "test",
+  "price": 123500,
+  "desks": {
+   "estimating": [{ "text": "Roof A: 10,000 SF, SBS 2-ply", "cite": "R-101 p.1" }, { "text": "Bid price $123,500 (10,000 SF, $12.35/SF)", "cite": "BID-2026-01-01/EST-Bid-*.pdf" }],
+   "qa": [{ "text": "Penny audit PASS 40/40", "cite": "INTERNAL-Penny-Audit" }],
+   "compliance": [{ "text": "Spec: test basis of design", "cite": "SPEC-SCHEDULE.json" }]
+  }
+ },
+ "board": { "bids": [{ "job": "TEST Synthetic Warehouse", "status": "open", "due": "2026-01-15", "engine_price": 123500, "audit": "PASS", "flag": "" }], "runs": [], "audit_day": "2026-01-01" },
+ "briefing": { "date": "2026-01-01", "markdown": "# Gaizka daily briefing - test\n\n## 1. Bids due (bid desk)\n\n- TEST Synthetic Warehouse due 2026-01-15\n\n## 2. Runs in the last 24 hours (run log)\n\n- no runs\n\n## 4. Audit flags\n\n- open-jobs audit 2026-01-01: no failures\n" }
+}

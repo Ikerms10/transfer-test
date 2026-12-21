@@ -1,0 +1,15 @@
+{
+  "_note": "TRAINING SAMPLE - a made-up well-pad tie-in. Not a real client, site or project.",
+  "slug": "SAMPLE-PAD-TIEIN",
+  "name": "SAMPLE - Well Pad 7 Production Tie-In (training job)",
+  "client": "[CLIENT NAME TBD]",
+  "site": "[SITE / LEASE TBD]",
+  "service_class": "normal",
+  "bond_required": false,
+  "workers_on_site": 9,
+  "mobilizations": 1,
+  "permits": ["hot_work", "excavation_one_call", "county_road_crossing"],
+  "regulatory_flags": {"process_safety_mgmt": "unknown", "pipeline_jurisdiction": "unknown", "confined_space": true, "h2s_area": true},
+  "equipment_days_override": {},
+  "files": {"mto": "mto.csv", "tanks": "tanks.json"}
+}

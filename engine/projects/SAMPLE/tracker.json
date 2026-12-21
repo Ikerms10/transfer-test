@@ -1,0 +1,17 @@
+{
+  "status": "TEST - made-up actuals to exercise the tracker (not a real job)",
+  "won": "TEST",
+  "retainage_pct": 0.10,
+  "lines": {
+    "01-MAT-INSULATION": {"committed": 117800.00, "actual": 82460.00, "pct": 0.70, "billed": 98000.00},
+    "01-MAT-MEMBRANE":   {"committed": 58900.00,  "actual": 30120.00, "pct": 0.50, "billed": 36000.00},
+    "01-MAT-ATTACH":     {"committed": 34950.00,  "actual": 19870.00, "pct": 0.55, "billed": 24000.00},
+    "01-MAT-METAL":      {"committed": 17400.00,  "actual": 3100.00,  "pct": 0.15, "billed": 3500.00},
+    "01-MAT-JOB":        {"committed": 14915.58,  "actual": 8950.00,  "pct": 0.60, "billed": 10500.00},
+    "02-LABOR":          {"committed": 0.00,      "actual": 79800.00, "pct": 0.50, "billed": 88000.00},
+    "03-EQUIP":          {"committed": 32460.00,  "actual": 18200.00, "pct": 0.55, "billed": 20000.00},
+    "04-GC":             {"committed": 0.00,      "actual": 13900.00, "pct": 0.50, "billed": 15500.00},
+    "06-SOFT":           {"committed": 10463.00,  "actual": 6200.00,  "pct": 0.60, "billed": 7000.00},
+    "07-CONT":           {"committed": 0.00,      "actual": 1250.00,  "pct": 0.10, "billed": 0.00}
+  }
+}

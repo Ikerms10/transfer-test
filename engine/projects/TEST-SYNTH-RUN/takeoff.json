@@ -1,0 +1,1264 @@
+{
+ "version": "takeoff_run 1.9",
+ "name": "TEST-SYNTH-RUN",
+ "slug": "TEST-SYNTH-Warehouse",
+ "files": [
+  "R-101-synthetic-roof-plan.pdf"
+ ],
+ "read_order": [
+  {
+   "seq": 1,
+   "step": "1 Roof plan",
+   "file": "R-101-synthetic-roof-plan.pdf",
+   "page": 1,
+   "sheet": "R-101"
+  }
+ ],
+ "superseded": [],
+ "sections": [
+  {
+   "name": "Roof A",
+   "plan_sf": {
+    "value": 46379,
+    "unit": "sf",
+    "basis": "geometry",
+    "sources": [
+     {
+      "file": "R-101-synthetic-roof-plan.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       145.5,
+       145.5,
+       1444.5,
+       868.5
+      ],
+      "evidence": "vector shape 2: area 46,379 SF at 1/16\" = 1'-0\""
+     },
+     {
+      "file": "R-101-synthetic-roof-plan.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       467.1,
+       43.3,
+       630.0,
+       76.9
+      ],
+      "evidence": "drawing scale 1/16\" = 1'-0\""
+     },
+     {
+      "file": "R-101-synthetic-roof-plan.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       576.0,
+       432.1,
+       786.9,
+       450.5
+      ],
+      "evidence": "ROOF AREA A \u2014 28,800 SF"
+     }
+    ],
+    "note": "drawn geometry 46,379 SF governs; printed tag 28,800 SF conflicts",
+    "conf": "high"
+   },
+   "slope": {
+    "value": 0.25,
+    "unit": "in/12",
+    "basis": "text",
+    "sources": [
+     {
+      "file": "R-101-synthetic-roof-plan.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       635.6,
+       451.6,
+       753.3,
+       470.0
+      ],
+      "evidence": "1/4\" PER FOOT"
+     }
+    ],
+    "note": "",
+    "conf": "high"
+   },
+   "system": {
+    "value": "TPO-60-FA",
+    "unit": null,
+    "basis": "text",
+    "sources": [
+     {
+      "file": "R-101-synthetic-roof-plan.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       1241.1,
+       936.1,
+       1467.9,
+       954.5
+      ],
+      "evidence": "60 MIL TPO FULLY ADHERED"
+     }
+    ],
+    "note": "",
+    "conf": "high"
+   },
+   "deck": {
+    "value": "steel deck",
+    "unit": null,
+    "basis": "text",
+    "sources": [
+     {
+      "file": "R-101-synthetic-roof-plan.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       910.5,
+       936.1,
+       1012.5,
+       954.5
+      ],
+      "evidence": "STEEL DECK"
+     }
+    ],
+    "note": "",
+    "conf": "high"
+   },
+   "insulation": {
+    "value": "tapered polyiso R-25 min",
+    "unit": null,
+    "basis": "text",
+    "sources": [
+     {
+      "file": "R-101-synthetic-roof-plan.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       321.6,
+       955.6,
+       519.0,
+       974.0
+      ],
+      "evidence": "TAPERED POLYISO, R-25"
+     }
+    ],
+    "note": "",
+    "conf": "high"
+   },
+   "tapered": {
+    "value": true,
+    "unit": null,
+    "basis": "text",
+    "sources": [
+     {
+      "file": "R-101-synthetic-roof-plan.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       321.6,
+       955.6,
+       519.0,
+       974.0
+      ],
+      "evidence": "TAPERED POLYISO, R-25"
+     }
+    ],
+    "note": "",
+    "conf": "high"
+   },
+   "coverboard": {
+    "value": true,
+    "unit": null,
+    "basis": "text",
+    "sources": [
+     {
+      "file": "R-101-synthetic-roof-plan.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       144.0,
+       955.6,
+       265.9,
+       974.0
+      ],
+      "evidence": "COVER BOARD"
+     }
+    ],
+    "note": "",
+    "conf": "high"
+   },
+   "tearoff": {
+    "value": "bur_gravel",
+    "unit": null,
+    "basis": "text",
+    "sources": [
+     {
+      "file": "R-101-synthetic-roof-plan.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       501.6,
+       936.1,
+       855.1,
+       954.5
+      ],
+      "evidence": "TWO LAYERS BUILT-UP ROOF WITH GRAVEL"
+     }
+    ],
+    "note": "",
+    "conf": "high"
+   },
+   "tearoff_layers": {
+    "value": 2,
+    "unit": "layers",
+    "basis": "text",
+    "sources": [
+     {
+      "file": "R-101-synthetic-roof-plan.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       501.6,
+       936.1,
+       855.1,
+       954.5
+      ],
+      "evidence": "TWO LAYERS BUILT-UP ROOF WITH GRAVEL"
+     }
+    ],
+    "note": "",
+    "conf": "high"
+   },
+   "drain": {
+    "value": 12,
+    "unit": "ea",
+    "basis": "count",
+    "sources": [
+     {
+      "file": "R-101-synthetic-roof-plan.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       288.0,
+       288.1,
+       483.6,
+       306.5
+      ],
+      "evidence": "RD TYP. 6 (printed count, symbols not drawn) [medium]"
+     },
+     {
+      "file": "R-101-synthetic-roof-plan.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       497.3,
+       288.1,
+       729.6,
+       306.5
+      ],
+      "evidence": "OD TYP. 6 (printed count, symbols not drawn) [medium]"
+     }
+    ],
+    "note": "printed count / tag - FIELD-VERIFY",
+    "conf": "medium"
+   },
+   "curb": {
+    "value": 3,
+    "unit": "ea",
+    "basis": "count",
+    "sources": [
+     {
+      "file": "R-101-synthetic-roof-plan.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       864.0,
+       648.1,
+       992.9,
+       666.5
+      ],
+      "evidence": "RTU-1 ON CURB (printed tag) [medium]"
+     },
+     {
+      "file": "R-101-synthetic-roof-plan.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       1006.7,
+       648.1,
+       1135.7,
+       666.5
+      ],
+      "evidence": "RTU-2 ON CURB (printed tag) [medium]"
+     },
+     {
+      "file": "R-101-synthetic-roof-plan.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       1149.4,
+       648.1,
+       1257.3,
+       666.5
+      ],
+      "evidence": "ROOF HATCH (hatch flashed as a curb) (printed tag) [medium]"
+     }
+    ],
+    "note": "printed count / tag - FIELD-VERIFY",
+    "conf": "medium"
+   },
+   "coping_lf": {
+    "value": 705,
+    "unit": "lf",
+    "basis": "geometry",
+    "sources": [
+     {
+      "file": "R-101-synthetic-roof-plan.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       145.5,
+       145.5,
+       1444.5,
+       868.5
+      ],
+      "evidence": "vector shape 2: perimeter 898.7 LF at 1/16\" = 1'-0\""
+     },
+     {
+      "file": "R-101-synthetic-roof-plan.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       1441.5,
+       289.5,
+       2020.5,
+       724.5
+      ],
+      "evidence": "shared edge with Roof B: 96.7 LF x 2"
+     },
+     {
+      "file": "R-101-synthetic-roof-plan.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       1112.9,
+       975.1,
+       1325.0,
+       993.5
+      ],
+      "evidence": "COPING AT ALL PARAPETS"
+     }
+    ],
+    "note": "outer outline at parapets (shared edges deducted from the larger roof) - general note, FIELD-VERIFY",
+    "conf": "medium"
+   },
+   "wall_flash_lf": {
+    "value": 705,
+    "unit": "lf",
+    "basis": "geometry",
+    "sources": [
+     {
+      "file": "R-101-synthetic-roof-plan.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       145.5,
+       145.5,
+       1444.5,
+       868.5
+      ],
+      "evidence": "vector shape 2: perimeter 898.7 LF at 1/16\" = 1'-0\""
+     },
+     {
+      "file": "R-101-synthetic-roof-plan.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       1441.5,
+       289.5,
+       2020.5,
+       724.5
+      ],
+      "evidence": "shared edge with Roof B: 96.7 LF x 2"
+     },
+     {
+      "file": "R-101-synthetic-roof-plan.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       1112.9,
+       975.1,
+       1325.0,
+       993.5
+      ],
+      "evidence": "COPING AT ALL PARAPETS"
+     }
+    ],
+    "note": "outer outline at parapets (shared edges deducted from the larger roof); base flashing at the same parapets - FIELD-VERIFY",
+    "conf": "medium"
+   },
+   "insul_avg_in": {
+    "value": 4.5,
+    "unit": "in",
+    "basis": "estimator_input",
+    "sources": [
+     {
+      "file": "project.py",
+      "sheet": "ESTIMATOR INPUT",
+      "page": null,
+      "bbox": null,
+      "evidence": "insul_avg_in in base project.py (thickness not dimensioned on drawings)"
+     }
+    ],
+    "note": "",
+    "conf": null
+   }
+  },
+  {
+   "name": "Roof B",
+   "plan_sf": {
+    "value": 12438,
+    "unit": "sf",
+    "basis": "geometry",
+    "sources": [
+     {
+      "file": "R-101-synthetic-roof-plan.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       1441.5,
+       289.5,
+       2020.5,
+       724.5
+      ],
+      "evidence": "vector shape 5: area 12,438 SF at 1/16\" = 1'-0\""
+     },
+     {
+      "file": "R-101-synthetic-roof-plan.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       467.1,
+       43.3,
+       630.0,
+       76.9
+      ],
+      "evidence": "drawing scale 1/16\" = 1'-0\""
+     },
+     {
+      "file": "R-101-synthetic-roof-plan.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       1548.0,
+       468.1,
+       1751.6,
+       486.5
+      ],
+      "evidence": "ROOF AREA B \u2014 7,680 SF"
+     }
+    ],
+    "note": "drawn geometry 12,438 SF governs; printed tag 7,680 SF conflicts",
+    "conf": "high"
+   },
+   "slope": {
+    "value": 0.25,
+    "unit": "in/12",
+    "basis": "text",
+    "sources": [
+     {
+      "file": "R-101-synthetic-roof-plan.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       635.6,
+       451.6,
+       753.3,
+       470.0
+      ],
+      "evidence": "1/4\" PER FOOT"
+     }
+    ],
+    "note": "",
+    "conf": "high"
+   },
+   "system": {
+    "value": "TPO-60-FA",
+    "unit": null,
+    "basis": "text",
+    "sources": [
+     {
+      "file": "R-101-synthetic-roof-plan.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       1241.1,
+       936.1,
+       1467.9,
+       954.5
+      ],
+      "evidence": "60 MIL TPO FULLY ADHERED"
+     }
+    ],
+    "note": "",
+    "conf": "high"
+   },
+   "deck": {
+    "value": "steel deck",
+    "unit": null,
+    "basis": "text",
+    "sources": [
+     {
+      "file": "R-101-synthetic-roof-plan.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       910.5,
+       936.1,
+       1012.5,
+       954.5
+      ],
+      "evidence": "STEEL DECK"
+     }
+    ],
+    "note": "",
+    "conf": "high"
+   },
+   "insulation": {
+    "value": "tapered polyiso R-25 min",
+    "unit": null,
+    "basis": "text",
+    "sources": [
+     {
+      "file": "R-101-synthetic-roof-plan.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       321.6,
+       955.6,
+       519.0,
+       974.0
+      ],
+      "evidence": "TAPERED POLYISO, R-25"
+     }
+    ],
+    "note": "",
+    "conf": "high"
+   },
+   "tapered": {
+    "value": true,
+    "unit": null,
+    "basis": "text",
+    "sources": [
+     {
+      "file": "R-101-synthetic-roof-plan.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       321.6,
+       955.6,
+       519.0,
+       974.0
+      ],
+      "evidence": "TAPERED POLYISO, R-25"
+     }
+    ],
+    "note": "",
+    "conf": "high"
+   },
+   "coverboard": {
+    "value": true,
+    "unit": null,
+    "basis": "text",
+    "sources": [
+     {
+      "file": "R-101-synthetic-roof-plan.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       144.0,
+       955.6,
+       265.9,
+       974.0
+      ],
+      "evidence": "COVER BOARD"
+     }
+    ],
+    "note": "",
+    "conf": "high"
+   },
+   "tearoff": {
+    "value": "bur_gravel",
+    "unit": null,
+    "basis": "text",
+    "sources": [
+     {
+      "file": "R-101-synthetic-roof-plan.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       501.6,
+       936.1,
+       855.1,
+       954.5
+      ],
+      "evidence": "TWO LAYERS BUILT-UP ROOF WITH GRAVEL"
+     }
+    ],
+    "note": "",
+    "conf": "high"
+   },
+   "tearoff_layers": {
+    "value": 2,
+    "unit": "layers",
+    "basis": "text",
+    "sources": [
+     {
+      "file": "R-101-synthetic-roof-plan.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       501.6,
+       936.1,
+       855.1,
+       954.5
+      ],
+      "evidence": "TWO LAYERS BUILT-UP ROOF WITH GRAVEL"
+     }
+    ],
+    "note": "",
+    "conf": "high"
+   },
+   "coping_lf": {
+    "value": 451,
+    "unit": "lf",
+    "basis": "geometry",
+    "sources": [
+     {
+      "file": "R-101-synthetic-roof-plan.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       1441.5,
+       289.5,
+       2020.5,
+       724.5
+      ],
+      "evidence": "vector shape 5: perimeter 450.7 LF at 1/16\" = 1'-0\""
+     },
+     {
+      "file": "R-101-synthetic-roof-plan.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       1112.9,
+       975.1,
+       1325.0,
+       993.5
+      ],
+      "evidence": "COPING AT ALL PARAPETS"
+     }
+    ],
+    "note": "outer outline at parapets (shared edges deducted from the larger roof) - general note, FIELD-VERIFY",
+    "conf": "medium"
+   },
+   "wall_flash_lf": {
+    "value": 451,
+    "unit": "lf",
+    "basis": "geometry",
+    "sources": [
+     {
+      "file": "R-101-synthetic-roof-plan.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       1441.5,
+       289.5,
+       2020.5,
+       724.5
+      ],
+      "evidence": "vector shape 5: perimeter 450.7 LF at 1/16\" = 1'-0\""
+     },
+     {
+      "file": "R-101-synthetic-roof-plan.pdf",
+      "sheet": "R-101",
+      "page": 1,
+      "bbox": [
+       1112.9,
+       975.1,
+       1325.0,
+       993.5
+      ],
+      "evidence": "COPING AT ALL PARAPETS"
+     }
+    ],
+    "note": "outer outline at parapets (shared edges deducted from the larger roof); base flashing at the same parapets - FIELD-VERIFY",
+    "conf": "medium"
+   },
+   "insul_avg_in": {
+    "value": 4.5,
+    "unit": "in",
+    "basis": "estimator_input",
+    "sources": [
+     {
+      "file": "project.py",
+      "sheet": "ESTIMATOR INPUT",
+      "page": null,
+      "bbox": null,
+      "evidence": "insul_avg_in in base project.py (thickness not dimensioned on drawings)"
+     }
+    ],
+    "note": "",
+    "conf": null
+   }
+  }
+ ],
+ "job": {},
+ "estimator_inputs": {
+  "crews": {
+   "value": 2,
+   "unit": null,
+   "basis": "estimator_input",
+   "sources": [
+    {
+     "file": "project.py",
+     "sheet": "ESTIMATOR INPUT",
+     "page": null,
+     "bbox": null,
+     "evidence": "crews in base project.py"
+    }
+   ],
+   "note": "",
+   "conf": null
+  },
+  "crane_days": {
+   "value": 4,
+   "unit": null,
+   "basis": "estimator_input",
+   "sources": [
+    {
+     "file": "project.py",
+     "sheet": "ESTIMATOR INPUT",
+     "page": null,
+     "bbox": null,
+     "evidence": "crane_days in base project.py"
+    }
+   ],
+   "note": "",
+   "conf": null
+  },
+  "hvhz": {
+   "value": false,
+   "unit": null,
+   "basis": "estimator_input",
+   "sources": [
+    {
+     "file": "project.py",
+     "sheet": "ESTIMATOR INPUT",
+     "page": null,
+     "bbox": null,
+     "evidence": "hvhz in base project.py"
+    }
+   ],
+   "note": "",
+   "conf": null
+  },
+  "bond": {
+   "value": false,
+   "unit": null,
+   "basis": "estimator_input",
+   "sources": [
+    {
+     "file": "project.py",
+     "sheet": "ESTIMATOR INPUT",
+     "page": null,
+     "bbox": null,
+     "evidence": "bond in base project.py"
+    }
+   ],
+   "note": "",
+   "conf": null
+  },
+  "warranty_years": {
+   "value": 20,
+   "unit": null,
+   "basis": "estimator_input",
+   "sources": [
+    {
+     "file": "project.py",
+     "sheet": "ESTIMATOR INPUT",
+     "page": null,
+     "bbox": null,
+     "evidence": "warranty_years in base project.py"
+    }
+   ],
+   "note": "",
+   "conf": null
+  }
+ },
+ "facts": {
+  "roof_area": [
+   {
+    "value": "28,800",
+    "file": "R-101-synthetic-roof-plan.pdf",
+    "sheet": "R-101",
+    "page": 1,
+    "bbox": [
+     576.0,
+     432.1,
+     845.3,
+     470.0
+    ],
+    "evidence": "28,800 SF"
+   },
+   {
+    "value": "7,680",
+    "file": "R-101-synthetic-roof-plan.pdf",
+    "sheet": "R-101",
+    "page": 1,
+    "bbox": [
+     1548.0,
+     468.1,
+     1751.6,
+     486.5
+    ],
+    "evidence": "7,680 SF"
+   }
+  ],
+  "slope": [
+   {
+    "value": "1/4\" PER FOOT",
+    "file": "R-101-synthetic-roof-plan.pdf",
+    "sheet": "R-101",
+    "page": 1,
+    "bbox": [
+     576.0,
+     432.1,
+     845.3,
+     470.0
+    ],
+    "evidence": "1/4\" PER FOOT"
+   }
+  ],
+  "scale": [
+   {
+    "value": "1/16\" = 1'-0\"",
+    "file": "R-101-synthetic-roof-plan.pdf",
+    "sheet": "R-101",
+    "page": 1,
+    "bbox": [
+     72.0,
+     43.3,
+     630.0,
+     76.9
+    ],
+    "evidence": "SCALE: 1/16\" = 1'-0\""
+   }
+  ],
+  "deck": [
+   {
+    "value": "STEEL",
+    "file": "R-101-synthetic-roof-plan.pdf",
+    "sheet": "R-101",
+    "page": 1,
+    "bbox": [
+     144.0,
+     936.1,
+     1581.1,
+     1013.0
+    ],
+    "evidence": "STEEL DECK"
+   }
+  ],
+  "existing_system": [
+   {
+    "value": "BUILT-UP",
+    "file": "R-101-synthetic-roof-plan.pdf",
+    "sheet": "R-101",
+    "page": 1,
+    "bbox": [
+     144.0,
+     936.1,
+     1581.1,
+     1013.0
+    ],
+    "evidence": "EXISTING ROOF: TWO LAYERS BUILT-UP"
+   }
+  ],
+  "new_system": [
+   {
+    "value": "BUILT-UP",
+    "file": "R-101-synthetic-roof-plan.pdf",
+    "sheet": "R-101",
+    "page": 1,
+    "bbox": [
+     144.0,
+     936.1,
+     1581.1,
+     1013.0
+    ],
+    "evidence": "BUILT-UP"
+   },
+   {
+    "value": "60 MIL TPO",
+    "file": "R-101-synthetic-roof-plan.pdf",
+    "sheet": "R-101",
+    "page": 1,
+    "bbox": [
+     144.0,
+     936.1,
+     1581.1,
+     1013.0
+    ],
+    "evidence": "60 MIL TPO"
+   }
+  ],
+  "attachment": [
+   {
+    "value": "FULLY ADHERED",
+    "file": "R-101-synthetic-roof-plan.pdf",
+    "sheet": "R-101",
+    "page": 1,
+    "bbox": [
+     144.0,
+     936.1,
+     1581.1,
+     1013.0
+    ],
+    "evidence": "FULLY ADHERED"
+   }
+  ],
+  "insulation": [
+   {
+    "value": "COVER BOARD",
+    "file": "R-101-synthetic-roof-plan.pdf",
+    "sheet": "R-101",
+    "page": 1,
+    "bbox": [
+     144.0,
+     936.1,
+     1581.1,
+     1013.0
+    ],
+    "evidence": "COVER BOARD"
+   },
+   {
+    "value": "TAPERED POLYISO",
+    "file": "R-101-synthetic-roof-plan.pdf",
+    "sheet": "R-101",
+    "page": 1,
+    "bbox": [
+     144.0,
+     936.1,
+     1581.1,
+     1013.0
+    ],
+    "evidence": "TAPERED POLYISO"
+   }
+  ],
+  "r_value": [
+   {
+    "value": "25",
+    "file": "R-101-synthetic-roof-plan.pdf",
+    "sheet": "R-101",
+    "page": 1,
+    "bbox": [
+     144.0,
+     936.1,
+     1581.1,
+     1013.0
+    ],
+    "evidence": "R-25"
+   }
+  ],
+  "layers": [
+   {
+    "value": "TWO",
+    "file": "R-101-synthetic-roof-plan.pdf",
+    "sheet": "R-101",
+    "page": 1,
+    "bbox": [
+     144.0,
+     936.1,
+     1581.1,
+     1013.0
+    ],
+    "evidence": "TWO LAYERS"
+   }
+  ],
+  "manufacturer": [
+   {
+    "value": "CARLISLE",
+    "file": "R-101-synthetic-roof-plan.pdf",
+    "sheet": "R-101",
+    "page": 1,
+    "bbox": [
+     144.0,
+     936.1,
+     1581.1,
+     1013.0
+    ],
+    "evidence": "CARLISLE"
+   },
+   {
+    "value": "GAF",
+    "file": "R-101-synthetic-roof-plan.pdf",
+    "sheet": "R-101",
+    "page": 1,
+    "bbox": [
+     144.0,
+     936.1,
+     1581.1,
+     1013.0
+    ],
+    "evidence": "GAF"
+   }
+  ],
+  "warranty": [
+   {
+    "value": "20",
+    "file": "R-101-synthetic-roof-plan.pdf",
+    "sheet": "R-101",
+    "page": 1,
+    "bbox": [
+     144.0,
+     936.1,
+     1581.1,
+     1013.0
+    ],
+    "evidence": "20 YEAR NDL WARRANTY"
+   }
+  ],
+  "wind_code": [
+   {
+    "value": "ASCE 7-22",
+    "file": "R-101-synthetic-roof-plan.pdf",
+    "sheet": "R-101",
+    "page": 1,
+    "bbox": [
+     144.0,
+     936.1,
+     1581.1,
+     1013.0
+    ],
+    "evidence": "ASCE 7-22"
+   }
+  ],
+  "wind_speed": [
+   {
+    "value": "140",
+    "file": "R-101-synthetic-roof-plan.pdf",
+    "sheet": "R-101",
+    "page": 1,
+    "bbox": [
+     144.0,
+     936.1,
+     1581.1,
+     1013.0
+    ],
+    "evidence": "ULTIMATE DESIGN WIND SPEED 140 MPH"
+   }
+  ],
+  "exposure": [
+   {
+    "value": "C",
+    "file": "R-101-synthetic-roof-plan.pdf",
+    "sheet": "R-101",
+    "page": 1,
+    "bbox": [
+     144.0,
+     936.1,
+     1581.1,
+     1013.0
+    ],
+    "evidence": "EXPOSURE C"
+   }
+  ],
+  "risk_category": [
+   {
+    "value": "II",
+    "file": "R-101-synthetic-roof-plan.pdf",
+    "sheet": "R-101",
+    "page": 1,
+    "bbox": [
+     144.0,
+     936.1,
+     1581.1,
+     1013.0
+    ],
+    "evidence": "RISK CATEGORY II"
+   }
+  ],
+  "fl_approval": [
+   {
+    "value": "FLORIDA PRODUCT APPROVAL",
+    "file": "R-101-synthetic-roof-plan.pdf",
+    "sheet": "R-101",
+    "page": 1,
+    "bbox": [
+     144.0,
+     936.1,
+     1581.1,
+     1013.0
+    ],
+    "evidence": "FLORIDA PRODUCT APPROVAL"
+   }
+  ],
+  "asbestos": [
+   {
+    "value": "ASBESTOS",
+    "file": "R-101-synthetic-roof-plan.pdf",
+    "sheet": "R-101",
+    "page": 1,
+    "bbox": [
+     144.0,
+     936.1,
+     1581.1,
+     1013.0
+    ],
+    "evidence": "ASBESTOS"
+   }
+  ]
+ },
+ "rfis": [
+  "Roof A: drawn area 46,379 SF vs printed tag 28,800 SF (-38%) - architect to confirm (priced on drawn geometry)",
+  "Roof B: drawn area 12,438 SF vs printed tag 7,680 SF (-38%) - architect to confirm (priced on drawn geometry)",
+  "Roof A - confirm quantity or 'none': edge_lf (not shown); gutter_lf (not shown); scupper (not shown); pipe (not shown)",
+  "Roof B - confirm quantity or 'none': edge_lf (not shown); gutter_lf (not shown); drain (not shown); scupper (not shown); curb (not shown); pipe (not shown)",
+  "No roof details sheets found in the set - provide or confirm not applicable",
+  "No structural deck sheets found in the set - provide or confirm not applicable",
+  "No mep roof items sheets found in the set - provide or confirm not applicable",
+  "No div 07 specs sheets found in the set - provide or confirm not applicable",
+  "No div 01 specs sheets found in the set - provide or confirm not applicable"
+ ],
+ "hold": null,
+ "source_check": {
+  "values": 26,
+  "unsourced": [],
+  "no_confidence": [],
+  "pass": true
+ },
+ "comparison": {
+  "against": "project.py",
+  "tolerance": 0.02,
+  "rows": [
+   {
+    "section": "Roof A",
+    "field": "coping_lf",
+    "new": 705,
+    "old": 706,
+    "diff": -0.00141643059490085,
+    "pass": null
+   },
+   {
+    "section": "Roof A",
+    "field": "curb",
+    "new": 3,
+    "old": 3,
+    "diff": 0.0,
+    "pass": null
+   },
+   {
+    "section": "Roof A",
+    "field": "drain",
+    "new": 12,
+    "old": 12,
+    "diff": 0.0,
+    "pass": null
+   },
+   {
+    "section": "Roof A",
+    "field": "insul_avg_in",
+    "new": 4.5,
+    "old": 4.5,
+    "diff": 0.0,
+    "pass": null
+   },
+   {
+    "section": "Roof A",
+    "field": "plan_sf",
+    "new": 46379,
+    "old": 46379,
+    "diff": 0.0,
+    "pass": true
+   },
+   {
+    "section": "Roof A",
+    "field": "slope",
+    "new": 0.25,
+    "old": 0.25,
+    "diff": 0.0,
+    "pass": null
+   },
+   {
+    "section": "Roof A",
+    "field": "tearoff_layers",
+    "new": 2,
+    "old": 2,
+    "diff": 0.0,
+    "pass": null
+   },
+   {
+    "section": "Roof A",
+    "field": "wall_flash_lf",
+    "new": 705,
+    "old": 706,
+    "diff": -0.00141643059490085,
+    "pass": null
+   },
+   {
+    "section": "Roof B",
+    "field": "coping_lf",
+    "new": 451,
+    "old": 451,
+    "diff": 0.0,
+    "pass": null
+   },
+   {
+    "section": "Roof B",
+    "field": "insul_avg_in",
+    "new": 4.5,
+    "old": 4.5,
+    "diff": 0.0,
+    "pass": null
+   },
+   {
+    "section": "Roof B",
+    "field": "plan_sf",
+    "new": 12438,
+    "old": 12438,
+    "diff": 0.0,
+    "pass": true
+   },
+   {
+    "section": "Roof B",
+    "field": "slope",
+    "new": 0.25,
+    "old": 0.25,
+    "diff": 0.0,
+    "pass": null
+   },
+   {
+    "section": "Roof B",
+    "field": "tearoff_layers",
+    "new": 2,
+    "old": 2,
+    "diff": 0.0,
+    "pass": null
+   },
+   {
+    "section": "Roof B",
+    "field": "wall_flash_lf",
+    "new": 451,
+    "old": 451,
+    "diff": 0.0,
+    "pass": null
+   }
+  ],
+  "missing_sections": [],
+  "areas_pass": true,
+  "counts_lengths_pass": null
+ }
+}

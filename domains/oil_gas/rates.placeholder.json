@@ -1,0 +1,508 @@
+{
+ "_note": "Oil & gas domain rate table. Every value is a PLACEHOLDER (or a JUDGMENT rule) until the company fills it with its own number + source document (see training/03-calibration.md). A client quote is refused while any non-COMPANY rate is used.",
+ "_version": "oilgas-kit-placeholder-2026-12",
+ "labor.foreman": {
+  "value": 110,
+  "unit": "$/h",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "labor.welder": {
+  "value": 100,
+  "unit": "$/h",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "labor.fitter": {
+  "value": 90,
+  "unit": "$/h",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "labor.helper": {
+  "value": 60,
+  "unit": "$/h",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "labor.operator": {
+  "value": 95,
+  "unit": "$/h",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "labor.hse_tech": {
+  "value": 85,
+  "unit": "$/h",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "labor.insulator": {
+  "value": 70,
+  "unit": "$/h",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "labor.painter": {
+  "value": 70,
+  "unit": "$/h",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "labor.hours_per_day": {
+  "value": 10,
+  "unit": "h/day",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "crew.piping": {
+  "value": 7,
+  "unit": "men",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration. Crew = 1 foreman, 2 welders, 2 fitters, 2 helpers (see estimator.CREWS)."
+ },
+ "crew.tank": {
+  "value": 8,
+  "unit": "men",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration. Crew = 1 foreman, 3 welders, 2 fitters, 2 helpers."
+ },
+ "prod.pipe_erect_mh_lf.2": {
+  "value": 0.2,
+  "unit": "MH/LF",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "prod.pipe_erect_mh_lf.3": {
+  "value": 0.28,
+  "unit": "MH/LF",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "prod.pipe_erect_mh_lf.4": {
+  "value": 0.35,
+  "unit": "MH/LF",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "prod.pipe_erect_mh_lf.6": {
+  "value": 0.5,
+  "unit": "MH/LF",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "prod.pipe_erect_mh_lf.8": {
+  "value": 0.65,
+  "unit": "MH/LF",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "prod.pipe_erect_mh_lf.10": {
+  "value": 0.8,
+  "unit": "MH/LF",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "prod.pipe_erect_mh_lf.12": {
+  "value": 0.95,
+  "unit": "MH/LF",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "prod.weld_mh_per_di.STD": {
+  "value": 0.5,
+  "unit": "MH per diameter-inch",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "prod.weld_mh_per_di.XS": {
+  "value": 0.65,
+  "unit": "MH per diameter-inch",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "prod.weld_mh_per_di.160": {
+  "value": 0.9,
+  "unit": "MH per diameter-inch",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "factor.material_labor.CS": {
+  "value": 1.0,
+  "unit": "x",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "factor.material_labor.SS": {
+  "value": 1.5,
+  "unit": "x",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "factor.material_labor.CR": {
+  "value": 1.8,
+  "unit": "x",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "prod.boltup_mh_per_nps": {
+  "value": 0.12,
+  "unit": "MH per inch NPS per flanged joint",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "prod.boltup_mh_min": {
+  "value": 0.5,
+  "unit": "MH per flanged joint (minimum)",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "prod.valve_set_mh_per_nps": {
+  "value": 0.25,
+  "unit": "MH per inch NPS",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "prod.tank_erect_mh_per_ton": {
+  "value": 28,
+  "unit": "MH/ton steel",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "prod.tank_set_shop_mh_each": {
+  "value": 24,
+  "unit": "MH per shop-built tank set + connect",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "prod.hydrotest_mh_per_lf": {
+  "value": 0.03,
+  "unit": "MH/LF",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "prod.coat_mh_per_sf": {
+  "value": 0.04,
+  "unit": "MH/SF",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "prod.insul_mh_per_lf": {
+  "value": 0.18,
+  "unit": "MH/LF",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "mat.pipe_cs_std_lf.2": {
+  "value": 6.5,
+  "unit": "$/LF",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "mat.pipe_cs_std_lf.3": {
+  "value": 11,
+  "unit": "$/LF",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "mat.pipe_cs_std_lf.4": {
+  "value": 15,
+  "unit": "$/LF",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "mat.pipe_cs_std_lf.6": {
+  "value": 26,
+  "unit": "$/LF",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "mat.pipe_cs_std_lf.8": {
+  "value": 38,
+  "unit": "$/LF",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "mat.pipe_cs_std_lf.10": {
+  "value": 55,
+  "unit": "$/LF",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "mat.pipe_cs_std_lf.12": {
+  "value": 70,
+  "unit": "$/LF",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "factor.schedule_mat.STD": {
+  "value": 1.0,
+  "unit": "x",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "factor.schedule_mat.XS": {
+  "value": 1.35,
+  "unit": "x",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "factor.schedule_mat.160": {
+  "value": 2.0,
+  "unit": "x",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "factor.material_mat.CS": {
+  "value": 1.0,
+  "unit": "x",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "factor.material_mat.SS": {
+  "value": 3.2,
+  "unit": "x",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "factor.material_mat.CR": {
+  "value": 2.6,
+  "unit": "x",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "mat.fitting_per_nps.elbow": {
+  "value": 12,
+  "unit": "$ per inch NPS (CS STD)",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "mat.fitting_per_nps.tee": {
+  "value": 20,
+  "unit": "$ per inch NPS (CS STD)",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "mat.fitting_per_nps.reducer": {
+  "value": 15,
+  "unit": "$ per inch NPS (CS STD)",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "mat.fitting_per_nps.flange": {
+  "value": 25,
+  "unit": "$ per inch NPS (CS STD)",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "mat.fitting_per_nps.cap": {
+  "value": 10,
+  "unit": "$ per inch NPS (CS STD)",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "mat.fitting_per_nps.valve_gate": {
+  "value": 150,
+  "unit": "$ per inch NPS (CS STD)",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "mat.fitting_per_nps.valve_ball": {
+  "value": 180,
+  "unit": "$ per inch NPS (CS STD)",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "mat.fitting_per_nps.valve_check": {
+  "value": 140,
+  "unit": "$ per inch NPS (CS STD)",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "mat.gasket_bolt_set_per_nps": {
+  "value": 9,
+  "unit": "$ per inch NPS per flanged joint",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "mat.tank_shop_per_bbl": {
+  "value": 95,
+  "unit": "$/bbl, shop-built tank delivered",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "mat.tank_steel_per_ton": {
+  "value": 2400,
+  "unit": "$/ton fabricated plate",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "mat.coating_per_sf": {
+  "value": 4.5,
+  "unit": "$/SF material",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "mat.insulation_per_lf": {
+  "value": 18,
+  "unit": "$/LF (2 in, jacketed)",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "mat.consumables_pct_of_labor": {
+  "value": 0.06,
+  "unit": "x labor $ (rod, gas, grinding)",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "nde.rt_per_weld": {
+  "value": 85,
+  "unit": "$ per radiographed weld",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "nde.pct.normal": {
+  "value": 0.05,
+  "unit": "share of welds",
+  "status": "JUDGMENT",
+  "source": "JUDGMENT - default random examination share for normal service; the job spec / governing code edition decides. Confirm per job (RFI if the spec is silent)."
+ },
+ "nde.pct.severe": {
+  "value": 1.0,
+  "unit": "share of welds",
+  "status": "JUDGMENT",
+  "source": "JUDGMENT - 100% examination default for severe/critical service; the job spec decides."
+ },
+ "test.hydro_setup_per_pkg": {
+  "value": 1500,
+  "unit": "$ per test package",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "sub.tank_foundation_per_lf": {
+  "value": 220,
+  "unit": "$/LF of ring wall circumference",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "equip.crane_50t": {
+  "value": 1800,
+  "unit": "$/day",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "equip.welding_rig": {
+  "value": 250,
+  "unit": "$/day",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "equip.pickup": {
+  "value": 120,
+  "unit": "$/day",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "equip.forklift": {
+  "value": 300,
+  "unit": "$/day",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "equip.light_tower": {
+  "value": 90,
+  "unit": "$/day",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "hse.tech_share_of_labor_mh": {
+  "value": 0.08,
+  "unit": "HSE tech MH per craft MH",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "hse.ppe_per_manday": {
+  "value": 18,
+  "unit": "$/man-day",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "hse.gas_monitor_per_day": {
+  "value": 45,
+  "unit": "$/day per crew",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "hse.orientation_per_worker": {
+  "value": 250,
+  "unit": "$ per worker (site orientation + drug/alcohol test)",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "hse.plan_lump": {
+  "value": 3500,
+  "unit": "$ per job (job-specific HSE plan, JSAs)",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "gc.mobilization_lump": {
+  "value": 8000,
+  "unit": "$ per mobilization",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "gc.per_diem_per_manday": {
+  "value": 75,
+  "unit": "$/man-day",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "permit.default_fee": {
+  "value": 500,
+  "unit": "$ per permit (fee + admin)",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "rule.pipe_joint_ft": {
+  "value": 40,
+  "unit": "ft",
+  "status": "JUDGMENT",
+  "source": "JUDGMENT - double-random length pipe assumed when the MTO gives no field-weld count; the isometrics win when they count welds."
+ },
+ "rule.steel_lb_per_sf_per_in": {
+  "value": 40.8,
+  "unit": "lb/SF per inch thickness",
+  "status": "JUDGMENT",
+  "source": "Physics: carbon steel 490 lb/ft3 / 12 = 40.8 lb per SF per inch of plate."
+ },
+ "markup.contingency_pct": {
+  "value": 0.05,
+  "unit": "x direct",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "markup.overhead_pct": {
+  "value": 0.1,
+  "unit": "x cost",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "markup.profit_pct": {
+  "value": 0.1,
+  "unit": "x cost+OH",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "markup.bond_pct": {
+  "value": 0.015,
+  "unit": "x price (only when a bond is required)",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ },
+ "markup.round_up_step": {
+  "value": 500,
+  "unit": "$",
+  "status": "PLACEHOLDER",
+  "source": "KIT PLACEHOLDER - illustrative value so the pipeline runs end to end. NOT market data. Replace with the company's own figure + source document via calibration."
+ }
+}

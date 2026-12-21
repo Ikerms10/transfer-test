@@ -1,0 +1,1228 @@
+{
+ "version": "takeoff_run 1.9",
+ "name": "E2E-SYNTH-R102",
+ "slug": "E2E-SYNTH-R102",
+ "files": [
+  "R-102-synthetic-symbols.pdf"
+ ],
+ "read_order": [
+  {
+   "seq": 1,
+   "step": "1 Roof plan",
+   "file": "R-102-synthetic-symbols.pdf",
+   "page": 1,
+   "sheet": "R-102"
+  }
+ ],
+ "superseded": [],
+ "sections": [
+  {
+   "name": "Roof A",
+   "plan_sf": {
+    "value": 46279,
+    "unit": "sf",
+    "basis": "geometry",
+    "sources": [
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       146.0,
+       146.0,
+       1444.0,
+       868.0
+      ],
+      "evidence": "vector shape 0: area 46,279 SF at 1/16\" = 1'-0\""
+     },
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       307.1,
+       50.7,
+       404.8,
+       75.4
+      ],
+      "evidence": "drawing scale 1/16\" = 1'-0\""
+     },
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       576.0,
+       432.8,
+       773.4,
+       454.8
+      ],
+      "evidence": "ROOF AREA A - 46,279 SF"
+     }
+    ],
+    "note": "drawn geometry matches printed tag",
+    "conf": "high"
+   },
+   "slope": {
+    "value": 0.25,
+    "unit": "in/12",
+    "basis": "text",
+    "sources": [
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       619.4,
+       457.1,
+       705.0,
+       473.6
+      ],
+      "evidence": "1/4\" PER FOOT"
+     }
+    ],
+    "note": "",
+    "conf": "high"
+   },
+   "system": {
+    "value": "TPO-60-FA",
+    "unit": null,
+    "basis": "text",
+    "sources": [
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       880.6,
+       948.2,
+       1034.0,
+       963.3
+      ],
+      "evidence": "60 MIL TPO FULLY ADHERED"
+     }
+    ],
+    "note": "",
+    "conf": "high"
+   },
+   "deck": {
+    "value": "steel deck",
+    "unit": null,
+    "basis": "text",
+    "sources": [
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       659.3,
+       948.2,
+       727.7,
+       963.3
+      ],
+      "evidence": "STEEL DECK"
+     }
+    ],
+    "note": "",
+    "conf": "high"
+   },
+   "insulation": {
+    "value": "tapered polyiso R-25 min",
+    "unit": null,
+    "basis": "text",
+    "sources": [
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       1231.1,
+       948.2,
+       1364.3,
+       963.3
+      ],
+      "evidence": "TAPERED POLYISO, R-25"
+     }
+    ],
+    "note": "",
+    "conf": "high"
+   },
+   "tapered": {
+    "value": true,
+    "unit": null,
+    "basis": "text",
+    "sources": [
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       1231.1,
+       948.2,
+       1364.3,
+       963.3
+      ],
+      "evidence": "TAPERED POLYISO, R-25"
+     }
+    ],
+    "note": "",
+    "conf": "high"
+   },
+   "coverboard": {
+    "value": true,
+    "unit": null,
+    "basis": "text",
+    "sources": [
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       1112.5,
+       948.2,
+       1193.8,
+       963.3
+      ],
+      "evidence": "COVER BOARD"
+     }
+    ],
+    "note": "",
+    "conf": "high"
+   },
+   "tearoff": {
+    "value": "bur_gravel",
+    "unit": null,
+    "basis": "text",
+    "sources": [
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       383.0,
+       948.2,
+       622.0,
+       963.3
+      ],
+      "evidence": "TWO LAYERS BUILT-UP ROOF WITH GRAVEL"
+     }
+    ],
+    "note": "",
+    "conf": "high"
+   },
+   "tearoff_layers": {
+    "value": 2,
+    "unit": "layers",
+    "basis": "text",
+    "sources": [
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       383.0,
+       948.2,
+       622.0,
+       963.3
+      ],
+      "evidence": "TWO LAYERS BUILT-UP ROOF WITH GRAVEL"
+     }
+    ],
+    "note": "",
+    "conf": "high"
+   },
+   "curb": {
+    "value": 2,
+    "unit": "ea",
+    "basis": "count",
+    "sources": [
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       281.0,
+       361.0,
+       297.0,
+       373.0
+      ],
+      "evidence": "symbol = legend 'RTU ON CURB' (1-part, 16x12 pt) [high]"
+     },
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       378.0,
+       422.0,
+       394.0,
+       434.0
+      ],
+      "evidence": "symbol = legend 'RTU ON CURB' (1-part, 16x12 pt) [high]"
+     }
+    ],
+    "note": "",
+    "conf": "high"
+   },
+   "drain": {
+    "value": 6,
+    "unit": "ea",
+    "basis": "count",
+    "sources": [
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       297.0,
+       251.0,
+       309.0,
+       263.0
+      ],
+      "evidence": "symbol = legend 'ROOF DRAIN' (3-part, 12x12 pt) [high]"
+     },
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       394.0,
+       312.0,
+       406.0,
+       324.0
+      ],
+      "evidence": "symbol = legend 'ROOF DRAIN' (3-part, 12x12 pt) [high]"
+     },
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       491.0,
+       373.0,
+       503.0,
+       385.0
+      ],
+      "evidence": "symbol = legend 'ROOF DRAIN' (3-part, 12x12 pt) [high]"
+     },
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       588.0,
+       434.0,
+       600.0,
+       446.0
+      ],
+      "evidence": "symbol = legend 'ROOF DRAIN' (3-part, 12x12 pt) [high]"
+     },
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       685.0,
+       495.0,
+       697.0,
+       507.0
+      ],
+      "evidence": "symbol = legend 'ROOF DRAIN' (3-part, 12x12 pt) [high]"
+     },
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       782.0,
+       556.0,
+       794.0,
+       568.0
+      ],
+      "evidence": "symbol = legend 'ROOF DRAIN' (3-part, 12x12 pt) [high]"
+     }
+    ],
+    "note": "",
+    "conf": "high"
+   },
+   "hatch": {
+    "value": 1,
+    "unit": "ea",
+    "basis": "count",
+    "sources": [
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       864.0,
+       726.0,
+       878.0,
+       740.0
+      ],
+      "evidence": "symbol = legend 'ROOF HATCH' (2-part, 14x14 pt) [high]"
+     }
+    ],
+    "note": "",
+    "conf": "high"
+   },
+   "overflow_drain": {
+    "value": 6,
+    "unit": "ea",
+    "basis": "count",
+    "sources": [
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       877.0,
+       615.0,
+       893.0,
+       631.0
+      ],
+      "evidence": "symbol = legend 'OVERFLOW DRAIN' (2-part, 16x16 pt) [high]"
+     },
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       974.0,
+       676.0,
+       990.0,
+       692.0
+      ],
+      "evidence": "symbol = legend 'OVERFLOW DRAIN' (2-part, 16x16 pt) [high]"
+     },
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       1071.0,
+       737.0,
+       1087.0,
+       753.0
+      ],
+      "evidence": "symbol = legend 'OVERFLOW DRAIN' (2-part, 16x16 pt) [high]"
+     },
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       1168.0,
+       798.0,
+       1184.0,
+       814.0
+      ],
+      "evidence": "symbol = legend 'OVERFLOW DRAIN' (2-part, 16x16 pt) [high]"
+     },
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       1265.0,
+       237.0,
+       1281.0,
+       253.0
+      ],
+      "evidence": "symbol = legend 'OVERFLOW DRAIN' (2-part, 16x16 pt) [high]"
+     },
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       1362.0,
+       298.0,
+       1378.0,
+       314.0
+      ],
+      "evidence": "symbol = legend 'OVERFLOW DRAIN' (2-part, 16x16 pt) [high]"
+     }
+    ],
+    "note": "",
+    "conf": "high"
+   },
+   "pipe": {
+    "value": 4,
+    "unit": "ea",
+    "basis": "count",
+    "sources": [
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       480.0,
+       486.0,
+       486.0,
+       492.0
+      ],
+      "evidence": "symbol = legend 'PIPE PENETRATION' (1-part, 6x6 pt) [high]"
+     },
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       577.0,
+       547.0,
+       583.0,
+       553.0
+      ],
+      "evidence": "symbol = legend 'PIPE PENETRATION' (1-part, 6x6 pt) [high]"
+     },
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       674.0,
+       608.0,
+       680.0,
+       614.0
+      ],
+      "evidence": "symbol = legend 'PIPE PENETRATION' (1-part, 6x6 pt) [high]"
+     },
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       771.0,
+       669.0,
+       777.0,
+       675.0
+      ],
+      "evidence": "symbol = legend 'PIPE PENETRATION' (1-part, 6x6 pt) [high]"
+     }
+    ],
+    "note": "",
+    "conf": "high"
+   },
+   "coping_lf": {
+    "value": 801.2,
+    "unit": "lf",
+    "basis": "geometry",
+    "sources": [
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       146.0,
+       146.0,
+       146.0,
+       868.0
+      ],
+      "evidence": "160.4 LF coping [high] - drawn in the legend line style for coping"
+     },
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       146.0,
+       868.0,
+       1444.0,
+       868.0
+      ],
+      "evidence": "288.4 LF coping [high] - drawn in the legend line style for coping"
+     },
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       1444.0,
+       724.0,
+       1444.0,
+       868.0
+      ],
+      "evidence": "32.0 LF coping [high] - drawn in the legend line style for coping"
+     },
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       1444.0,
+       146.0,
+       1444.0,
+       290.0
+      ],
+      "evidence": "32.0 LF coping [high] - drawn in the legend line style for coping"
+     },
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       146.0,
+       146.0,
+       1444.0,
+       146.0
+      ],
+      "evidence": "288.4 LF coping [high] - drawn in the legend line style for coping"
+     },
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       307.1,
+       50.7,
+       404.8,
+       75.4
+      ],
+      "evidence": "drawing scale 1/16\" = 1'-0\""
+     }
+    ],
+    "note": "5 measured edge piece(s)",
+    "conf": "high"
+   }
+  },
+  {
+   "name": "Roof B",
+   "plan_sf": {
+    "value": 12345,
+    "unit": "sf",
+    "basis": "geometry",
+    "sources": [
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       1444.0,
+       290.0,
+       2020.0,
+       724.0
+      ],
+      "evidence": "vector shape 1: area 12,345 SF at 1/16\" = 1'-0\""
+     },
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       307.1,
+       50.7,
+       404.8,
+       75.4
+      ],
+      "evidence": "drawing scale 1/16\" = 1'-0\""
+     },
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       1600.0,
+       462.8,
+       1797.4,
+       484.8
+      ],
+      "evidence": "ROOF AREA B - 12,345 SF"
+     }
+    ],
+    "note": "drawn geometry matches printed tag",
+    "conf": "high"
+   },
+   "slope": {
+    "value": 0.25,
+    "unit": "in/12",
+    "basis": "text",
+    "sources": [
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       619.4,
+       457.1,
+       705.0,
+       473.6
+      ],
+      "evidence": "1/4\" PER FOOT"
+     }
+    ],
+    "note": "",
+    "conf": "high"
+   },
+   "system": {
+    "value": "TPO-60-FA",
+    "unit": null,
+    "basis": "text",
+    "sources": [
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       880.6,
+       948.2,
+       1034.0,
+       963.3
+      ],
+      "evidence": "60 MIL TPO FULLY ADHERED"
+     }
+    ],
+    "note": "",
+    "conf": "high"
+   },
+   "deck": {
+    "value": "steel deck",
+    "unit": null,
+    "basis": "text",
+    "sources": [
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       659.3,
+       948.2,
+       727.7,
+       963.3
+      ],
+      "evidence": "STEEL DECK"
+     }
+    ],
+    "note": "",
+    "conf": "high"
+   },
+   "insulation": {
+    "value": "tapered polyiso R-25 min",
+    "unit": null,
+    "basis": "text",
+    "sources": [
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       1231.1,
+       948.2,
+       1364.3,
+       963.3
+      ],
+      "evidence": "TAPERED POLYISO, R-25"
+     }
+    ],
+    "note": "",
+    "conf": "high"
+   },
+   "tapered": {
+    "value": true,
+    "unit": null,
+    "basis": "text",
+    "sources": [
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       1231.1,
+       948.2,
+       1364.3,
+       963.3
+      ],
+      "evidence": "TAPERED POLYISO, R-25"
+     }
+    ],
+    "note": "",
+    "conf": "high"
+   },
+   "coverboard": {
+    "value": true,
+    "unit": null,
+    "basis": "text",
+    "sources": [
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       1112.5,
+       948.2,
+       1193.8,
+       963.3
+      ],
+      "evidence": "COVER BOARD"
+     }
+    ],
+    "note": "",
+    "conf": "high"
+   },
+   "tearoff": {
+    "value": "bur_gravel",
+    "unit": null,
+    "basis": "text",
+    "sources": [
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       383.0,
+       948.2,
+       622.0,
+       963.3
+      ],
+      "evidence": "TWO LAYERS BUILT-UP ROOF WITH GRAVEL"
+     }
+    ],
+    "note": "",
+    "conf": "high"
+   },
+   "tearoff_layers": {
+    "value": 2,
+    "unit": "layers",
+    "basis": "text",
+    "sources": [
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       383.0,
+       948.2,
+       622.0,
+       963.3
+      ],
+      "evidence": "TWO LAYERS BUILT-UP ROOF WITH GRAVEL"
+     }
+    ],
+    "note": "",
+    "conf": "high"
+   },
+   "drain": {
+    "value": 2,
+    "unit": "ea",
+    "basis": "count",
+    "sources": [
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       1595.0,
+       395.0,
+       1607.0,
+       407.0
+      ],
+      "evidence": "symbol = legend 'ROOF DRAIN' (3-part, 12x12 pt) [high]"
+     },
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       1692.0,
+       456.0,
+       1704.0,
+       468.0
+      ],
+      "evidence": "symbol = legend 'ROOF DRAIN' (3-part, 12x12 pt) [high]"
+     }
+    ],
+    "note": "",
+    "conf": "high"
+   },
+   "pipe": {
+    "value": 3,
+    "unit": "ea",
+    "basis": "count",
+    "sources": [
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       1792.0,
+       520.0,
+       1798.0,
+       526.0
+      ],
+      "evidence": "symbol = legend 'PIPE PENETRATION' (1-part, 6x6 pt) [high]"
+     },
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       1889.0,
+       581.0,
+       1895.0,
+       587.0
+      ],
+      "evidence": "symbol = legend 'PIPE PENETRATION' (1-part, 6x6 pt) [high]"
+     },
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       1530.0,
+       642.0,
+       1536.0,
+       648.0
+      ],
+      "evidence": "symbol = legend 'PIPE PENETRATION' (1-part, 6x6 pt) [high]"
+     }
+    ],
+    "note": "",
+    "conf": "high"
+   },
+   "coping_lf": {
+    "value": 128.0,
+    "unit": "lf",
+    "basis": "geometry",
+    "sources": [
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       1444.0,
+       724.0,
+       2020.0,
+       724.0
+      ],
+      "evidence": "128.0 LF coping [high] - drawn in the legend line style for coping"
+     },
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       307.1,
+       50.7,
+       404.8,
+       75.4
+      ],
+      "evidence": "drawing scale 1/16\" = 1'-0\""
+     }
+    ],
+    "note": "1 measured edge piece(s)",
+    "conf": "high"
+   },
+   "gutter_lf": {
+    "value": 128.0,
+    "unit": "lf",
+    "basis": "geometry",
+    "sources": [
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       1444.0,
+       290.0,
+       2020.0,
+       290.0
+      ],
+      "evidence": "128.0 LF gutter [high] - drawn in the legend line style for gutter"
+     },
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       307.1,
+       50.7,
+       404.8,
+       75.4
+      ],
+      "evidence": "drawing scale 1/16\" = 1'-0\""
+     }
+    ],
+    "note": "1 measured edge piece(s)",
+    "conf": "high"
+   },
+   "edge_lf": {
+    "value": 96.4,
+    "unit": "lf",
+    "basis": "geometry",
+    "sources": [
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       2020.0,
+       290.0,
+       2020.0,
+       724.0
+      ],
+      "evidence": "96.4 LF edge [high] - drawn in the legend line style for edge"
+     },
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       307.1,
+       50.7,
+       404.8,
+       75.4
+      ],
+      "evidence": "drawing scale 1/16\" = 1'-0\""
+     }
+    ],
+    "note": "1 measured edge piece(s)",
+    "conf": "high"
+   },
+   "wall_flash_lf": {
+    "value": 96.4,
+    "unit": "lf",
+    "basis": "geometry",
+    "sources": [
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       1444.0,
+       290.0,
+       1444.0,
+       724.0
+      ],
+      "evidence": "96.4 LF wall_flash [medium] - abuts Roof A - wall flashing on the smaller roof"
+     },
+     {
+      "file": "R-102-synthetic-symbols.pdf",
+      "sheet": "R-102",
+      "page": 1,
+      "bbox": [
+       307.1,
+       50.7,
+       404.8,
+       75.4
+      ],
+      "evidence": "drawing scale 1/16\" = 1'-0\""
+     }
+    ],
+    "note": "1 measured edge piece(s) - FIELD-VERIFY trim type",
+    "conf": "medium"
+   }
+  }
+ ],
+ "job": {},
+ "estimator_inputs": {},
+ "facts": {
+  "roof_area": [
+   {
+    "value": "46,279",
+    "file": "R-102-synthetic-symbols.pdf",
+    "sheet": "R-102",
+    "page": 1,
+    "bbox": [
+     576.0,
+     432.8,
+     773.4,
+     454.8
+    ],
+    "evidence": "46,279 SF"
+   },
+   {
+    "value": "12,345",
+    "file": "R-102-synthetic-symbols.pdf",
+    "sheet": "R-102",
+    "page": 1,
+    "bbox": [
+     576.0,
+     457.1,
+     1797.4,
+     484.8
+    ],
+    "evidence": "12,345 SF"
+   }
+  ],
+  "slope": [
+   {
+    "value": "1/4\" PER FOOT",
+    "file": "R-102-synthetic-symbols.pdf",
+    "sheet": "R-102",
+    "page": 1,
+    "bbox": [
+     576.0,
+     457.1,
+     1797.4,
+     484.8
+    ],
+    "evidence": "1/4\" PER FOOT"
+   }
+  ],
+  "scale": [
+   {
+    "value": "1/16\" = 1'-0\"",
+    "file": "R-102-synthetic-symbols.pdf",
+    "sheet": "R-102",
+    "page": 1,
+    "bbox": [
+     72.0,
+     50.7,
+     404.8,
+     75.4
+    ],
+    "evidence": "SCALE: 1/16\" = 1'-0\""
+   }
+  ],
+  "deck": [
+   {
+    "value": "STEEL",
+    "file": "R-102-synthetic-symbols.pdf",
+    "sheet": "R-102",
+    "page": 1,
+    "bbox": [
+     144.0,
+     948.2,
+     1390.6,
+     963.3
+    ],
+    "evidence": "STEEL DECK"
+   }
+  ],
+  "existing_system": [
+   {
+    "value": "BUILT-UP",
+    "file": "R-102-synthetic-symbols.pdf",
+    "sheet": "R-102",
+    "page": 1,
+    "bbox": [
+     144.0,
+     948.2,
+     1390.6,
+     963.3
+    ],
+    "evidence": "EXISTING ROOF: TWO LAYERS BUILT-UP"
+   }
+  ],
+  "new_system": [
+   {
+    "value": "BUILT-UP",
+    "file": "R-102-synthetic-symbols.pdf",
+    "sheet": "R-102",
+    "page": 1,
+    "bbox": [
+     144.0,
+     948.2,
+     1390.6,
+     963.3
+    ],
+    "evidence": "BUILT-UP"
+   },
+   {
+    "value": "60 MIL TPO",
+    "file": "R-102-synthetic-symbols.pdf",
+    "sheet": "R-102",
+    "page": 1,
+    "bbox": [
+     144.0,
+     948.2,
+     1390.6,
+     963.3
+    ],
+    "evidence": "60 MIL TPO"
+   }
+  ],
+  "attachment": [
+   {
+    "value": "FULLY ADHERED",
+    "file": "R-102-synthetic-symbols.pdf",
+    "sheet": "R-102",
+    "page": 1,
+    "bbox": [
+     144.0,
+     948.2,
+     1390.6,
+     963.3
+    ],
+    "evidence": "FULLY ADHERED"
+   }
+  ],
+  "insulation": [
+   {
+    "value": "COVER BOARD",
+    "file": "R-102-synthetic-symbols.pdf",
+    "sheet": "R-102",
+    "page": 1,
+    "bbox": [
+     144.0,
+     948.2,
+     1390.6,
+     963.3
+    ],
+    "evidence": "COVER BOARD"
+   },
+   {
+    "value": "TAPERED POLYISO",
+    "file": "R-102-synthetic-symbols.pdf",
+    "sheet": "R-102",
+    "page": 1,
+    "bbox": [
+     144.0,
+     948.2,
+     1390.6,
+     963.3
+    ],
+    "evidence": "TAPERED POLYISO"
+   }
+  ],
+  "r_value": [
+   {
+    "value": "25",
+    "file": "R-102-synthetic-symbols.pdf",
+    "sheet": "R-102",
+    "page": 1,
+    "bbox": [
+     144.0,
+     948.2,
+     1390.6,
+     963.3
+    ],
+    "evidence": "R-25"
+   }
+  ],
+  "layers": [
+   {
+    "value": "TWO",
+    "file": "R-102-synthetic-symbols.pdf",
+    "sheet": "R-102",
+    "page": 1,
+    "bbox": [
+     144.0,
+     948.2,
+     1390.6,
+     963.3
+    ],
+    "evidence": "TWO LAYERS"
+   }
+  ]
+ },
+ "rfis": [
+  "Roof A: tapered polyiso average thickness not shown on the drawings or spec - tapered insulation NOT priced; provide the tapered layout / average thickness (RFI)",
+  "Roof B: tapered polyiso average thickness not shown on the drawings or spec - tapered insulation NOT priced; provide the tapered layout / average thickness (RFI)",
+  "Roof A - confirm quantity or 'none': edge_lf (not shown); gutter_lf (not shown); wall_flash_lf (not shown); scupper (not shown)",
+  "Roof B - confirm quantity or 'none': scupper (not shown); curb (not shown)",
+  "No roof details sheets found in the set - provide or confirm not applicable",
+  "No structural deck sheets found in the set - provide or confirm not applicable",
+  "No mep roof items sheets found in the set - provide or confirm not applicable",
+  "No div 07 specs sheets found in the set - provide or confirm not applicable",
+  "No div 01 specs sheets found in the set - provide or confirm not applicable"
+ ],
+ "hold": null,
+ "source_check": {
+  "values": 30,
+  "unsourced": [],
+  "no_confidence": [],
+  "pass": true
+ },
+ "comparison": null
+}

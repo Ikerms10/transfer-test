@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Example Roofing and Sheet Metal · AI Office</title>
+<meta name="office-token" content="__OFFICE_TOKEN__">
+<link rel="stylesheet" href="office.css">
+</head>
+<body>
+<header id="top">
+  <div class="banner-title">
+    <p id="subtitle">AI estimating office · starter kit</p>
+  </div>
+  <nav class="controls" aria-label="Office controls">
+    <button id="demoBtn" class="primary" type="button">&#9654; Demo Mode</button>
+    <div class="seg" role="group" aria-label="Camera">
+      <button data-cam="overview" type="button" class="on" title="Overview (O)">Office</button><button data-cam="gm" type="button" title="Gaizka (G)">Gaizka</button><button data-cam="lounge" type="button" title="Lounge (L)">Lounge</button>
+    </div>
+    <button id="walkBtn" type="button" title="Walk mode (M)">Walk</button>
+    <button id="feedBtn" type="button" aria-expanded="true">Activity</button>
+    <button id="helpBtn" type="button" title="Controls (H)" aria-label="Controls">?</button>
+  </nav>
+  <div id="stats" class="stats" aria-label="Engine figures"></div>
+</header>
+
+<div id="stage" aria-label="3D office. Drag to look around, arrow keys or WASD to move. Click a person to chat, click a desk to inspect."></div>
+<div id="labels" aria-hidden="true"></div>
+<div id="banner" class="banner" hidden></div>
+<div id="mode" class="mode"></div>
+<div id="nearDesk" class="near" hidden></div>
+
+<aside id="feed" class="panel feed">
+  <div class="ph"><strong>Live activity</strong>
+    <select id="feedFilter" aria-label="Filter by agent"><option value="">All agents</option></select></div>
+  <ol id="feedList"></ol>
+</aside>
+
+<section id="chat" class="panel chat" hidden aria-label="Chat" data-level="read">
+  <div class="ph chead">
+    <span id="chatAvatar" class="cav">G</span>
+    <div class="ctitle"><strong id="chatTitle">Chat</strong><span id="chatRole" class="crole"></span></div>
+    <button id="chatExpand" class="x" type="button" aria-label="Wider" title="Wider">⤢</button>
+    <button id="chatClose" class="x" type="button" aria-label="Close">×</button>
+  </div>
+  <div class="cbar">
+    <label>Permission <select id="chatLevel" aria-label="Permission level">
+      <option value="read">Read only</option><option value="edit">Can edit</option><option value="push">Can push</option></select></label>
+    <button id="chatNew" type="button">New chat</button>
+    <button id="chatStop" type="button" class="danger" hidden>Stop</button>
+  </div>
+  <div id="chatLog" class="log" aria-live="polite"></div>
+  <div id="attachList" class="attach"></div>
+  <form id="chatForm">
+    <button id="chatAttach" type="button" class="clip" aria-label="Attach a file" title="Attach a file (or drop it here)">📎</button>
+    <input id="chatFile" type="file" multiple hidden>
+    <textarea id="chatInput" rows="1" placeholder="Message Gaizka…" aria-label="Message"></textarea>
+    <button id="chatSend" class="primary send" type="submit" aria-label="Send">↑</button>
+  </form>
+</section>
+
+<section id="rpg" class="rpg" hidden aria-label="Talk" data-state="idle">
+  <div class="rpg-portrait" id="rpgPortrait" aria-hidden="true"><span class="rpg-think" id="rpgThink"><i></i><i></i><i></i></span></div>
+  <div class="rpg-box">
+    <div class="rpg-name" id="rpgName">GM: GAIZKA</div>
+    <button id="rpgClose" class="rpg-x" type="button" aria-label="Close (Esc)">×</button>
+    <div class="rpg-text" id="rpgText" aria-live="polite"></div>
+    <div class="rpg-step" id="rpgStep"></div>
+    <div class="rpg-actions" id="rpgActions">
+      <button type="button" id="rpgFull" hidden>View full reply</button>
+      <button type="button" id="rpgResume" hidden>Open in terminal</button>
+      <button type="button" id="rpgChat">Full chat · <span id="rpgLevel">Read only</span></button>
+      <a id="rpgCodespace" class="btnlink" target="_blank" rel="noopener" hidden>Open the live office (Codespace)</a>
+    </div>
+    <form id="rpgForm" class="rpg-form">
+      <input id="rpgInput" type="text" autocomplete="off" placeholder="Say something to Gaizka…" aria-label="Message">
+      <button id="rpgSend" type="submit" class="primary">Send ▶</button>
+    </form>
+  </div>
+</section>
+
+<section id="inspect" class="panel inspect" hidden aria-label="Desk details">
+  <div class="ph"><strong id="inTitle">Desk</strong><button id="inClose" class="x" type="button" aria-label="Close">×</button></div>
+  <div id="inBody"></div>
+</section>
+
+<aside id="drawer" class="drawer" hidden aria-label="Full reply">
+  <div class="ph"><strong id="drTitle">Full reply</strong><button id="drClose" class="x" type="button" aria-label="Close">×</button></div>
+  <article id="drBody" class="md"></article>
+</aside>
+
+<aside id="help" class="panel help" hidden aria-label="Controls">
+  <div class="ph"><strong>Move around</strong><button id="helpClose" class="x" type="button" aria-label="Close">×</button></div>
+  <ul>
+    <li><kbd>←</kbd><kbd>↑</kbd><kbd>→</kbd><kbd>↓</kbd> or <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> move</li>
+    <li><kbd>Q</kbd> <kbd>E</kbd> turn · <kbd>+</kbd> <kbd>−</kbd> zoom</li>
+    <li>Drag to look · right-drag to pan · scroll to zoom</li>
+    <li>Double-click the floor to fly there</li>
+    <li><kbd>1</kbd>–<kbd>9</kbd> departments · <kbd>G</kbd> Gaizka · <kbd>O</kbd> overview</li>
+    <li><kbd>M</kbd> walk mode · <kbd>Enter</kbd> talk at a desk</li>
+    <li><kbd>F</kbd> follow the selected person · <kbd>Esc</kbd> close</li>
+  </ul>
+  <div class="qrow">Graphics <span class="seg"><button data-q="low" type="button">Fast</button><button data-q="mid" type="button">Balanced</button><button data-q="high" type="button">Best</button></span></div>
+</aside>
+
+<footer id="actions" aria-label="Quick actions">
+  <button type="button" data-act="brief">Daily briefing</button>
+  <button type="button" data-act="board">Job board</button>
+  <button type="button" data-act="review">Roof review</button>
+  <button type="button" data-act="qa">Run QA checks</button>
+  <button type="button" data-act="wind">Audit specs &amp; wind</button>
+  <button type="button" data-act="diff">Check git diff</button>
+  <button type="button" data-act="bid">Summarize bid desk</button>
+  <button type="button" data-act="stop" class="danger">Stop running task</button>
+</footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script type="module" src="build/app.js"></script>
+</body>
+</html>

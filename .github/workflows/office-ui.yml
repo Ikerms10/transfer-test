@@ -1,0 +1,50 @@
+name: Office UI
+# Tests for the 3D office (office-ui/): server security, confidential filter, Claude bridge (stream-json, permission
+# levels, guard hook), the hosted single-file build, and a browser end-to-end run (Chromium, software WebGL).
+# The engine QA workflow is separate and unchanged.
+on:
+  pull_request:
+    paths: ["office-ui/**", ".claude/**", ".devcontainer/**", ".github/workflows/office-ui.yml", "engine/confidential_gate.py", "engine/repo_confidential_scan.py"]
+  push:
+    branches: [main]
+    paths: ["office-ui/**", ".claude/**", ".devcontainer/**", ".github/workflows/office-ui.yml", "engine/confidential_gate.py", "engine/repo_confidential_scan.py"]
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: office-ui/package-lock.json
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - name: Install and bundle
+        working-directory: office-ui
+        run: npm ci --no-audit --no-fund && npm run build
+      - name: Office tests
+        working-directory: office-ui
+        run: npm test
+      - name: Hosted demo builds offline and passes the confidential filter
+        working-directory: office-ui
+        run: npm run build:static -- --snapshot test/fixtures/snapshot.json
+      - name: Browser end-to-end (live server with a fake Claude, then the hosted page)
+        working-directory: office-ui
+        run: |
+          npm install --no-save --no-audit --no-fund playwright@1.63.0
+          npx playwright install --with-deps chromium
+          mkdir -p e2e-shots
+          export E2E_QUALITY=low
+          node test/e2e.js --shots e2e-shots
+          node test/e2e.js --static dist/office-demo.html --shots e2e-shots
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: office-screenshots
+          path: office-ui/e2e-shots
+          if-no-files-found: ignore

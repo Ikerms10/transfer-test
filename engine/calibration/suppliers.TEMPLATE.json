@@ -1,0 +1,15 @@
+[
+ {
+  "name": "[SUPPLIER NAME TBD]",
+  "contact": "[CONTACT TBD]",
+  "email": "[EMAIL TBD]",
+  "phone": "[PHONE TBD]",
+  "branch": "[BRANCH / CITY TBD]",
+  "groups": [
+   "metal",
+   "membrane",
+   "insulation"
+  ],
+  "source": "[WHO AT Company CONFIRMED THIS SUPPLIER, DATE TBD]"
+ }
+]

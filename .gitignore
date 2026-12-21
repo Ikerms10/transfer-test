@@ -1,0 +1,35 @@
+__pycache__/
+*.pyc
+.DS_Store
+# private data: never commit
+engine/calibration/private/
+engine/calibration/rates_intake.json
+*.env
+# job outputs belong on the company's drive, not in Git
+engine/projects/*/out/
+engine/projects/*/BID*/
+engine/runs/
+# Company company data (lives in EST_COMPANY_DIR; default engine/calibration) - never in the code repo
+engine/calibration/company_facts.json
+engine/calibration/suppliers.json
+engine/calibration/DROP/
+engine/calibration/UPLOAD-KIT/
+engine/calibration/reports/
+engine/calibration/history/
+engine/calibration/source-docs/
+engine/calibration/won-jobs/
+engine/calibration/pilot/
+engine/calibration/runs/
+engine/calibration/.company_data.lock
+bid-desk/
+**/.new_job.lock
+**/bid_log.lock
+# 2.5 company folders (roles, open-job audits, daily briefings)
+engine/calibration/team/
+engine/calibration/audits/
+engine/calibration/briefings/
+# kit outputs and private company data
+out/
+calibration/private/
+company_rates*.json
+domains/*/calibration/private/

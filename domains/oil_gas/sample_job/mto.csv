@@ -1,0 +1,15 @@
+line_no,item,nps,schedule,material,qty,unit,service,coat,insulate,source
+L-101,pipe,4,STD,CS,1200,LF,normal,yes,no,ISO-101 sh.1-4 (training sample)
+L-101,elbow,4,STD,CS,14,EA,normal,,,ISO-101 sh.1-4 (training sample)
+L-101,tee,4,STD,CS,3,EA,normal,,,ISO-101 sh.2
+L-101,flange,4,STD,CS,8,EA,normal,,,ISO-101 sh.3
+L-101,valve_gate,4,STD,CS,2,EA,normal,,,ISO-101 sh.3
+L-102,pipe,2,XS,CS,300,LF,normal,yes,no,ISO-102 sh.1
+L-102,elbow,2,XS,CS,10,EA,normal,,,ISO-102 sh.1
+L-102,valve_ball,2,XS,CS,4,EA,normal,,,ISO-102 sh.1
+L-102,flange,2,XS,CS,8,EA,normal,,,ISO-102 sh.1
+L-103,pipe,6,STD,CS,400,LF,normal,yes,yes,ISO-103 sh.1-2
+L-103,elbow,6,STD,CS,6,EA,normal,,,ISO-103 sh.1
+L-103,reducer,6,STD,CS,1,EA,normal,,,ISO-103 sh.2
+L-103,valve_check,6,STD,CS,1,EA,normal,,,ISO-103 sh.2
+L-103,flange,6,STD,CS,4,EA,normal,,,ISO-103 sh.2

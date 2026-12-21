@@ -1,0 +1,377 @@
+{
+ "agents": [
+  {
+   "id": "gm",
+   "name": "Gaizka",
+   "title": "GM",
+   "dept": "command",
+   "status": "ACTIVE",
+   "chat": true,
+   "role": "Primary interface. Assigns tasks and workflows, verifies every agent's self-check, and releases a bid only after every QA check passes.",
+   "files": [
+    "engine/new_job.py",
+    "engine/nightly_audit.py",
+    "engine/ARCHITECTURE.md",
+    "engine/CLAUDE.md",
+    "engine/briefing.py",
+    "engine/open_jobs.py"
+   ],
+   "sign": "GM: GAIZKA",
+   "cards": [
+    [
+     "Blueprint",
+     "blueprint"
+    ],
+    [
+     "GM: Gaizka",
+     "dash"
+    ]
+   ]
+  },
+  {
+   "id": "estimating",
+   "name": "Estimating",
+   "title": "Estimator",
+   "dept": "precon",
+   "status": "ACTIVE",
+   "chat": true,
+   "role": "Blueprint takeoff, SF measurement by roof area, pricing at Company rates.",
+   "files": [
+    "engine/roofing_estimator.py",
+    "engine/takeoff_run.py",
+    "engine/auto_measure.py",
+    "engine/plan_intake.py",
+    "engine/map_assist.py",
+    "engine/roof_key.py",
+    "engine/geom.py",
+    "engine/edge_report.py",
+    "engine/roof_review.py",
+    "engine/repeat_check.py"
+   ],
+   "sign": "ESTIMATING",
+   "cards": [
+    [
+     "Roof Area Takeoff",
+     "blueprint"
+    ],
+    [
+     "Material Estimating",
+     "table"
+    ]
+   ]
+  },
+  {
+   "id": "bid_desk",
+   "name": "Bid Desk",
+   "title": "Sales",
+   "dept": "precon",
+   "status": "ACTIVE",
+   "chat": true,
+   "role": "Logs invitations to bid, tracks bids, prints the bid tracker.",
+   "files": [
+    "engine/bid_desk.py",
+    "engine/blind_test.py",
+    "engine/team.py"
+   ],
+   "sign": "BID DESK / SALES",
+   "cards": [
+    [
+     "Commercial Roofing Bids",
+     "doc"
+    ],
+    [
+     "Bid Tracker",
+     "table"
+    ]
+   ]
+  },
+  {
+   "id": "pm",
+   "name": "Project Mgmt",
+   "title": "PM",
+   "dept": "precon",
+   "status": "ACTIVE",
+   "chat": true,
+   "role": "Install phases, schedule, RFIs, PM summary, material list hand-off.",
+   "files": [
+    "engine/pm_summary_template.py",
+    "engine/checklist.py",
+    "engine/trace_list.py"
+   ],
+   "sign": "PROJECT MANAGEMENT",
+   "cards": [
+    [
+     "Roof Install Phases",
+     "gantt"
+    ],
+    [
+     "RFI Log",
+     "checklist"
+    ]
+   ]
+  },
+  {
+   "id": "accounting",
+   "name": "Accounting",
+   "title": "Project Accounting",
+   "dept": "ops",
+   "status": "ACTIVE",
+   "chat": true,
+   "role": "Job cost by scope and category from the released estimate; WIP, pay apps and retainage math (slots wait for the company's contract terms).",
+   "files": [
+    "engine/job_accounting.py",
+    "engine/dashboard.py",
+    "engine/roofing_estimator.py"
+   ],
+   "sign": "PROJECT ACCOUNTING",
+   "cards": [
+    [
+     "Budget Ledgers",
+     "table"
+    ],
+    [
+     "Progress Billing",
+     "doc"
+    ]
+   ]
+  },
+  {
+   "id": "procurement",
+   "name": "Procurement",
+   "title": "Vendors",
+   "dept": "ops",
+   "status": "ACTIVE",
+   "chat": true,
+   "role": "Material lists, supplier RFQs, quote comparison.",
+   "files": [
+    "engine/material_list.py",
+    "engine/rfq.py",
+    "engine/takeoff_export.py"
+   ],
+   "sign": "PROCUREMENT & VENDORS",
+   "cards": [
+    [
+     "Vendor Quotes",
+     "table"
+    ],
+    [
+     "Supplier RFQ",
+     "doc"
+    ]
+   ]
+  },
+  {
+   "id": "compliance",
+   "name": "Compliance",
+   "title": "Code & Wind",
+   "dept": "ops",
+   "status": "ACTIVE",
+   "chat": true,
+   "role": "Code edition, wind design, product approvals (FBC, HVHZ, NOA).",
+   "files": [
+    "engine/knowledge/03_florida_code_and_wind.md",
+    "engine/knowledge/01_csi_div07_specs.md",
+    "engine/knowledge/02_manufacturer_systems.md",
+    "engine/kb.py",
+    "engine/spec_reader.py",
+    "engine/detail_reader.py",
+    "engine/wind_zones.py"
+   ],
+   "sign": "CODE & COMPLIANCE",
+   "cards": [
+    [
+     "Florida Building Code",
+     "book"
+    ],
+    [
+     "Permit Approval",
+     "checklist"
+    ]
+   ]
+  },
+  {
+   "id": "admin",
+   "name": "Admin",
+   "title": "Bid & Feedback",
+   "dept": "admin",
+   "status": "ACTIVE",
+   "chat": true,
+   "role": "Builds the client-ready Company bid package and logs Company feedback into the rules.",
+   "files": [
+    "engine/proposal_template.py",
+    "engine/build_project.py",
+    "engine/package.py",
+    "engine/justification.py",
+    "engine/lessons_learned.md"
+   ],
+   "sign": "ADMIN & FEEDBACK",
+   "cards": [
+    [
+     "Client Bid Package",
+     "doc"
+    ],
+    [
+     "Company Feedback Log",
+     "chat"
+    ]
+   ]
+  },
+  {
+   "id": "data_tracking",
+   "name": "Data Tracking",
+   "title": "Rates & History",
+   "dept": "admin",
+   "status": "ACTIVE",
+   "chat": true,
+   "role": "Traces every Company rate to its source document and tracks historical bids.",
+   "files": [
+    "engine/calibration_map.py",
+    "engine/source_audit.py",
+    "engine/actual_compare.py",
+    "engine/price_band.py"
+   ],
+   "sign": "DATA TRACKING",
+   "cards": [
+    [
+     "Company Rate Sources",
+     "table"
+    ],
+    [
+     "Bid History",
+     "chart"
+    ]
+   ]
+  },
+  {
+   "id": "improvement",
+   "name": "Improvement",
+   "title": "Loops",
+   "dept": "admin",
+   "status": "ACTIVE",
+   "chat": true,
+   "role": "Fixes QA flags and reruns the regression and test jobs until they pass.",
+   "files": [
+    "engine/autofix.py",
+    "engine/nightly_audit.py",
+    "engine/system_stress.py",
+    "engine/release_diff.py",
+    "engine/open_jobs.py"
+   ],
+   "sign": "IMPROVEMENT LOOPS",
+   "cards": [
+    [
+     "Process Optimization",
+     "pie"
+    ],
+    [
+     "Regression Jobs",
+     "chart"
+    ]
+   ]
+  },
+  {
+   "id": "safety",
+   "name": "Safety",
+   "title": "Field Safety",
+   "dept": "field",
+   "status": "NEXT",
+   "chat": false,
+   "role": "Job safety plan, fall protection, PPE, incident logs. Planned; no engine module yet.",
+   "files": [],
+   "sign": "SAFETY",
+   "cards": [
+    [
+     "OSHA Records",
+     "checklist"
+    ],
+    [
+     "Incident Logs",
+     "doc"
+    ]
+   ]
+  },
+  {
+   "id": "warranty",
+   "name": "Warranty",
+   "title": "Closeout",
+   "dept": "field",
+   "status": "NEXT",
+   "chat": false,
+   "role": "Closeout packets, inspections, warranty certificates. Planned; no engine module yet.",
+   "files": [],
+   "sign": "WARRANTY & CLOSEOUT",
+   "cards": [
+    [
+     "Warranty Certificates",
+     "cert"
+    ],
+    [
+     "Closeout Folders",
+     "doc"
+    ]
+   ]
+  },
+  {
+   "id": "scheduling",
+   "name": "Scheduling",
+   "title": "Field Ops",
+   "dept": "field",
+   "status": "ACTIVE",
+   "chat": true,
+   "role": "Working days per scope from Company crew sizes and labor man-days; bid timeline.",
+   "files": [
+    "engine/roofing_estimator.py",
+    "engine/autobid.py"
+   ],
+   "sign": "SCHEDULING & FIELD OPS",
+   "cards": [
+    [
+     "Field Crew Dispatch",
+     "map"
+    ],
+    [
+     "Daily Calendar",
+     "table"
+    ]
+   ]
+  },
+  {
+   "id": "qa",
+   "name": "QA",
+   "title": "Quality Assurance",
+   "dept": "field",
+   "status": "ACTIVE",
+   "chat": true,
+   "role": "Penny audit, reverse trace, independent audit, confidential gate and the automated QA suite.",
+   "files": [
+    "engine/qa_suite.py",
+    "engine/penny_audit.py",
+    "engine/reverse_trace.py",
+    "engine/independent_audit.py",
+    "engine/verify_bid.py",
+    "engine/confidential_gate.py",
+    "engine/repo_confidential_scan.py",
+    "engine/repeat_check.py",
+    "engine/open_jobs.py"
+   ],
+   "sign": "QA (QUALITY ASSURANCE)",
+   "cards": [
+    [
+     "Penny Audit",
+     "checklist"
+    ],
+    [
+     "Reverse Trace",
+     "chart"
+    ]
+   ]
+  }
+ ],
+ "departments": {
+  "command": "Center Command",
+  "precon": "Pre-Construction & Estimating",
+  "ops": "Operations & Compliance",
+  "admin": "Admin & Data",
+  "field": "Quality & Field Execution"
+ }
+}

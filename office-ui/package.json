@@ -1,0 +1,26 @@
+{
+  "name": "est-office-ui",
+  "version": "1.0.0",
+  "private": true,
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --format=esm --minify --sourcemap --outfile=public/build/app.js",
+    "start": "node tools/ensure-build.js && node server.js",
+    "office": "npm start",
+    "test": "node --test test/office.test.js",
+    "stats": "node tools/engine-stats.js",
+    "snapshot": "node tools/snapshot.js",
+    "build:static": "npm run build && node tools/build-static.js",
+    "build:assets": "node tools/build-assets.js"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "4.1.1",
+    "@gltf-transform/extensions": "4.1.1",
+    "@gltf-transform/functions": "4.1.1",
+    "esbuild": "0.24.2",
+    "three": "0.170.0"
+  }
+}

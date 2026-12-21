@@ -1,0 +1,111 @@
+[
+  {
+    "supplier": "TEST Supplier A",
+    "date": "2026-12-09",
+    "quote_no": "TA-001",
+    "status": "TEST",
+    "valid_until": "2027-01-08",
+    "exclusions": [
+      "Crane delivery"
+    ],
+    "lines": {
+      "mat_sf.polyiso_per_inch": {
+        "unit_price": 0.58,
+        "unit": "sf",
+        "lead_days": 10
+      },
+      "mat_sf.coverboard_half_hd": {
+        "unit_price": 24.0,
+        "unit": "board",
+        "lead_days": 7
+      },
+      "mat_sf.tpo_60": {
+        "unit_price": 1290.0,
+        "unit": "roll",
+        "lead_days": 5
+      },
+      "mat_sf.fasteners_plates": {
+        "unit_price": 0.28,
+        "unit": "sf",
+        "lead_days": 3
+      },
+      "mat_sf.adhesive": {
+        "unit_price": 0.52,
+        "unit": "sf",
+        "lead_days": 3
+      },
+      "mat_unit.pipe": {
+        "unit_price": 42,
+        "unit": "ea",
+        "lead_days": 3
+      },
+      "mat_unit.curb": {
+        "unit_price": 175,
+        "unit": "ea",
+        "lead_days": 5
+      },
+      "mat_unit.drain": {
+        "unit_price": 340,
+        "unit": "ea",
+        "lead_days": 14
+      },
+      "mat_unit.scupper": {
+        "unit_price": 210,
+        "unit": "ea",
+        "lead_days": 14
+      },
+      "mat_unit.edge_lf": {
+        "unit_price": 68,
+        "unit": "stick",
+        "lead_days": 10
+      },
+      "mat_unit.coping_lf": {
+        "unit_price": 150,
+        "unit": "stick",
+        "lead_days": 10
+      },
+      "mat_unit.wall_flash_lf": {
+        "unit_price": 46,
+        "unit": "stick",
+        "lead_days": 10
+      }
+    }
+  },
+  {
+    "supplier": "TEST Supplier B",
+    "date": "2026-12-09",
+    "quote_no": "TB-77",
+    "status": "TEST",
+    "valid_until": "2026-12-30",
+    "exclusions": [
+      "Sheet metal not quoted"
+    ],
+    "lines": {
+      "mat_sf.polyiso_per_inch": {
+        "unit_price": 0.6,
+        "unit": "sf",
+        "lead_days": 12
+      },
+      "mat_sf.coverboard_half_hd": {
+        "unit_price": 0.74,
+        "unit": "sf",
+        "lead_days": 7
+      },
+      "mat_sf.tpo_60": {
+        "unit_price": 1.19,
+        "unit": "sf",
+        "lead_days": 4
+      },
+      "mat_sf.fasteners_plates": {
+        "unit_price": 0.29,
+        "unit": "sf",
+        "lead_days": 3
+      },
+      "mat_sf.adhesive": {
+        "unit_price": 0.5,
+        "unit": "sf",
+        "lead_days": 3
+      }
+    }
+  }
+]
