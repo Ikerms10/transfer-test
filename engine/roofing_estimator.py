@@ -246,12 +246,21 @@ def scope_of(system):
 
 
 # FL sales tax = 6% state + county discretionary surtax. Source: FL DOR form DR-15DSS "Discretionary Sales Surtax
-# Information for Calendar Year 2026" (R. 11/25). Sourced data, not a seed. Re-check each January.
+# Information for Calendar Year 2026" (R. 11/25). Sourced data, not a seed; all 67 counties.
+# The next year's form comes out every November (2027: R. 11/26 changes Broward, Gadsden, Gilchrist and Gulf): load it here AND in
+# independent_audit.SURTAX before pricing work bought in the new year.
 FL_STATE_TAX = 0.06
-FL_SURTAX_2026 = {"Brevard": .01, "Broward": .01, "Clay": .015, "Duval": .015, "Escambia": .015, "Hillsborough": .015,
-                  "Lake": .01, "Miami-Dade": .01, "Nassau": .01, "Okaloosa": .01, "Orange": .005, "Osceola": .015,
-                  "Palm Beach": .005, "Pinellas": .01, "Polk": .01, "St. Johns": .005, "Santa Rosa": .01,
-                  "Seminole": .01, "Volusia": .005}
+FL_SURTAX_2026 = {"Alachua": .015, "Baker": .01, "Bay": .01, "Bradford": .01, "Brevard": .01, "Broward": .01, "Calhoun": .015,
+     "Charlotte": .01, "Citrus": 0.0, "Clay": .015, "Collier": 0.0, "Columbia": .015, "DeSoto": .015, "Dixie": .01,
+     "Duval": .015, "Escambia": .015, "Flagler": .01, "Franklin": .015, "Gadsden": .015, "Gilchrist": .01,
+     "Glades": .01, "Gulf": .01, "Hamilton": .02, "Hardee": .01, "Hendry": .015, "Hernando": .005,
+     "Highlands": .015, "Hillsborough": .015, "Holmes": .015, "Indian River": .01, "Jackson": .015,
+     "Jefferson": .01, "Lafayette": .01, "Lake": .01, "Lee": .005, "Leon": .015, "Levy": .01, "Liberty": .015,
+     "Madison": .015, "Manatee": .01, "Marion": .015, "Martin": .005, "Miami-Dade": .01, "Monroe": .015,
+     "Nassau": .01, "Okaloosa": .01, "Okeechobee": .01, "Orange": .005, "Osceola": .015, "Palm Beach": .005,
+     "Pasco": .01, "Pinellas": .01, "Polk": .01, "Putnam": .01, "St. Johns": .005, "St. Lucie": .01,
+     "Santa Rosa": .01, "Sarasota": .01, "Seminole": .01, "Sumter": .01, "Suwannee": .01, "Taylor": .01,
+     "Union": .01, "Volusia": .005, "Wakulla": .015, "Walton": .01, "Washington": .015}
 
 
 def sales_tax_rate(job):
@@ -712,7 +721,8 @@ def to_sov(est):
               ("Permits, Engineering & Manufacturer Warranty", ["Soft Cost"])]
 
     def bucket(l):
-        c, item = l[0], l[1].lower()
+        # the words of the ITEM pick the row, never the roof's name ("Event Center: TPO field" is not a vent)
+        c, item = l[0], l[1].split(": ", 1)[-1].lower()
         if c == "Subcontract" and "insulating concrete" in item:   # v1.10 LWIC base = insulation scope
             return 2
         if c in ("General Cond.", "Subcontract"):
