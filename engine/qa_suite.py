@@ -383,6 +383,10 @@ def test_v25_unit():
     r2 = run("owner1", "team.py", "roles", "--set", "ana", "estimator")
     r3 = run("ana", "company_data.py", "undo")
     r4 = run("ana", "team.py", "roles", "--set", "ana", "chief")
+    for n, x in (("20260101", "one"), ("20260102", "two")):   # history copies of two uploads
+        h = Path(comp) / "history" / n; h.mkdir(parents=True); (h / "company_facts.json").write_text(_j.dumps({"v": x}))
+    u = [run("owner1", "company_data.py", "undo").stdout for _ in range(2)]
+    check("W3b undo twice goes two uploads back", "20260102" in u[0] and "20260101" in u[1] and "_undone" not in u[1].split("history/")[1], u)
     r5 = run("owner1", "team.py", "roles", "--set", "owner1", "estimator")
     check("W3 roles: first entry must make yourself chief; an estimator is refused (exit 6) loading Company data and changing "
           "roles; the last chief cannot demote himself; a chief can",
@@ -1126,6 +1130,16 @@ def test_v117c_unit():
         bad_c = True
     check("R5 county: case / 'County' suffix tolerated (DOR 2026 table), a non-Florida county is refused",
           E.sales_tax_rate({"county": "duval county"}) == 0.075 and E.sales_tax_rate({"county": "Broward"}) == 0.07 and bad_c)
+    import independent_audit as IA, bid_desk as BD
+    check("R5b all 67 counties of the DOR form, typed twice and equal", len(E.FL_SURTAX_2026) == 67 and IA.SURTAX == E.FL_SURTAX_2026)
+    ev = E.estimate(j()); ev = dict(ev, lines=[(l[0], l[1].split(": ", 1)[-1], *l[2:]) for l in ev["lines"]])
+    en = dict(ev, lines=[(l[0], l[1] if l[1].startswith(("Sales tax", "HVHZ")) else "Event Center & Edge Shop: " + l[1], *l[2:]) for l in ev["lines"]])
+    check("R5c a roof's own name never moves money between schedule-of-values rows", E.to_sov(ev) == E.to_sov(en))
+    many = [{"slug": f"J{i}", "job": f"Job <{i}>", "gc": "GC", "due": "2026-12-30", "received": None, "bid_amount": None, "status": "open", "notes": ""}
+            for i in range(60)]
+    h = BD.build_html(many)
+    check("R5d the bid tracker prints every bid (60 on several pages), names escaped", h.count('class="st open"') == 60
+          and h.count('class="page"') == 3 and "Job &lt;7&gt;" in h)
     pt = AB.proj_type(["SBS-2PLY", "SSMR-24GA", "SSMR-24GA-SA", "TPO-60-MF"])
     check("R6 client cover names systems in plain language - no engine keys (SSMR-24GA-SA ...) on a client document",
           pt == "SBS Modified Bitumen &amp; Standing-Seam Metal &amp; TPO Single-Ply Roofing" and not re.search(r"[A-Z]{3,}-\d", pt), pt)

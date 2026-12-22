@@ -282,7 +282,7 @@ def _m(x):
 
 
 def _undo():
-    C = company(); H = sorted((C / "history").glob("*")) if (C / "history").exists() else []
+    C = company(); H = sorted(h for h in (C / "history").glob("*") if not h.name.startswith("_undone")) if (C / "history").exists() else []   # undo twice = two steps back
     if not H:
         print("No history copy - nothing to undo."); return 3
     last = H[-1]

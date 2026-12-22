@@ -16,9 +16,19 @@ import sys
 from pathlib import Path
 
 FL_STATE = 0.06
-SURTAX = {"Duval": .015, "Orange": .005, "Miami-Dade": .01, "Broward": .01, "Hillsborough": .015, "Escambia": .015,
-          "Seminole": .01, "Osceola": .015, "Palm Beach": .005, "Pinellas": .01, "Polk": .01, "Brevard": .01,
-          "Volusia": .005, "Lake": .01, "St. Johns": .005, "Clay": .015, "Nassau": .01, "Okaloosa": .01, "Santa Rosa": .01}
+# FL DOR DR-15DSS, calendar year 2026 (R. 11/25): counties grouped by surtax, typed on its own here
+_BY_RATE_2026 = {
+    0.000: ("Citrus, Collier"),
+    0.005: ("Hernando, Lee, Martin, Orange, Palm Beach, St. Johns, Volusia"),
+    0.010: ("Baker, Bay, Bradford, Brevard, Broward, Charlotte, Dixie, Flagler, Gilchrist, Glades, Gulf, Hardee, "
+            "Indian River, Jefferson, Lafayette, Lake, Levy, Manatee, Miami-Dade, Nassau, Okaloosa, Okeechobee, "
+            "Pasco, Pinellas, Polk, Putnam, St. Lucie, Santa Rosa, Sarasota, Seminole, Sumter, Suwannee, Taylor, "
+            "Union, Walton"),
+    0.015: ("Alachua, Calhoun, Clay, Columbia, DeSoto, Duval, Escambia, Franklin, Gadsden, Hendry, Highlands, "
+            "Hillsborough, Holmes, Jackson, Leon, Liberty, Madison, Marion, Monroe, Osceola, Wakulla, Washington"),
+    0.020: ("Hamilton"),
+}
+SURTAX = {n: r for r, names in _BY_RATE_2026.items() for n in names.split(", ")}
 HOURS = 8.0                                  # hours per labor man-day
 # Crew sizes, OH&P % and permit % are NOT typed here: they are read from the released Internal Estimate's own labels.
 WASTES = (1.0, 1.03, 1.05, 1.10)             # insulation 3%, metal 5%, membrane 10%
@@ -98,7 +108,7 @@ def run(rel):
         A.check(g, f"sales tax = {rate:.1%} x material before tax", abs(c(mat_ex / 100 * rate) - c(tax[0]["amt"])) <= 1,
                 (mat_ex / 100, tax[0]["amt"]))
         if county:
-            k = next((x for x in SURTAX if x.lower() == str(county).lower().replace(" county", "")), None)
+            k = next((x for x in SURTAX if x.lower().replace("-", " ") == str(county).lower().replace(" county", "").replace("-", " ").strip()), None)
             A.check(g, f"tax rate = FL 6% + {county} surtax (DOR 2026)", k and abs(FL_STATE + SURTAX[k] - rate) < 1e-9,
                     (county, rate))
     permit = [l for l in L if l["item"].startswith("Permit")]

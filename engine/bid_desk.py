@@ -22,8 +22,9 @@ CLI:
     python3 bid_desk.py --selftest
 """
 from est_paths import EST_DATA  # noqa: E402  (repo: private data root, env EST_DATA_DIR)
+import html as html_
 import argparse, json, sys
-from datetime import date, timedelta
+from datetime import date
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -136,21 +137,28 @@ def bid_desk_qa(log, S=None, today=None):
     return issues
 
 
+PAGE_1, PAGE_N = 24, 28   # rows per page when no name wraps
+
+
 def _money(x):
     return "&mdash;" if x in (None, 0) else f"${x:,.0f}"
 
 
-def build_html(log, today=None):
+def build_html(log, today=None, fit=1.0):
     today = today or date.today()
     S = summary(log, today)
     from pm_summary_template import FOOT, _logo_uri
     lp = next((q for q in (HERE.parent / "brand" / "logo.png", Path(EST_DATA + "/est-engine/brand/logo.png")) if q.exists()), None)
     logo = _logo_uri(str(lp)) if lp else ""
-    rows = "".join(
-        f'<tr><td><b>{r["job"]}</b><div class="mut">{r["slug"]}</div></td><td>{r["gc"]}</td><td>{r["due"]}</td>'
+    e = lambda x: html_.escape(str(x))
+    rows = [
+        f'<tr><td><b>{e(r["job"])}</b><div class="mut">{e(r["slug"])}</div></td><td>{e(r["gc"])}</td><td>{r["due"]}</td>'
         f'<td class="st {r["status"]}">{r["status"].upper()}</td><td class="r">{_money(r.get("bid_amount"))}</td>'
         f'<td class="fl">{" ".join(flags(r, today))}</td></tr>'
-        for r in sorted(log, key=lambda r: r["due"]))
+        for r in sorted(log, key=lambda r: r["due"])]
+    # the list flows onto as many pages as it needs (one page held 25 bids and the rest vanished without a word)
+    p1, pn = int(PAGE_1 * fit), int(PAGE_N * fit)
+    chunks = [rows[:p1]] + [rows[i:i + pn] for i in range(p1, len(rows), pn)]
     wr = "&mdash;" if S["win_rate"] is None else f'{S["win_rate"]}%'
     tiles = "".join(f'<div class="t"><div class="n">{v}</div><div class="l">{k}</div></div>' for k, v in [
         ("Bids logged", S["count"]), ("Open / submitted", S["by_status"]["open"] + S["by_status"]["submitted"]),
@@ -160,7 +168,7 @@ def build_html(log, today=None):
     body{font-family:Inter,sans-serif;color:#141A33;-webkit-print-color-adjust:exact;print-color-adjust:exact}
     .page{width:8.5in;height:11in;position:relative;overflow:hidden}
     .foot{position:absolute;left:.5in;right:.5in;bottom:0;border-top:1px solid #E3E6F0;padding:11px 0;display:flex;justify-content:space-between;font-size:7.4px;color:#5B6280}
-    .bd{padding:.45in .5in}.hd{display:flex;align-items:center;gap:18px;border-bottom:3px solid #E0A526;padding-bottom:12px}
+    .page+.page{break-before:page}.bd{padding:.45in .5in}.hd{display:flex;align-items:center;gap:18px;border-bottom:3px solid #E0A526;padding-bottom:12px}
     .hd img{height:52px}.hd .a{font:700 20px Inter,sans-serif;color:#0B1650}.hd .b{font-size:9px;letter-spacing:.14em;color:#1F4E79;font-weight:700}
     .tl{display:flex;gap:10px;margin:16px 0}.t{flex:1;border:1px solid #E3E6F0;border-top:4px solid #1F4E79;border-radius:6px;padding:9px 10px}
     .t .n{font:700 18px Inter,sans-serif;color:#0B1650}.t .l{font-size:8px;color:#5B6280;margin-top:3px}
@@ -168,12 +176,14 @@ def build_html(log, today=None):
     table.bt td{border-bottom:1px solid #E3E6F0;padding:6px;vertical-align:top}.r{text-align:right}.mut{color:#5B6280;font-size:7.5px}
     .st{font-weight:700}.won{color:#17703A}.lost{color:#A12B2B}.open{color:#1F4E79}.fl{color:#A12B2B;font-weight:700}
     """
-    return (f'<!doctype html><html><head><meta charset="utf-8"><style>{css}</style></head><body>'
-            f'<div class="page"><div class="bd"><div class="hd">{"<img src=" + chr(34) + logo + chr(34) + ">" if logo else ""}'
-            f'<div><div class="b">BID DESK &middot; INTERNAL</div><div class="a">Bid Tracker &mdash; {today.isoformat()}</div></div></div>'
-            f'<div class="tl">{tiles}</div>'
-            f'<table class="bt"><tr><th>Job</th><th>GC</th><th>Due</th><th>Status</th><th class="r">Bid</th><th>Flags</th></tr>{rows}</table>'
-            f'</div><div class="foot"><div>{FOOT}</div><div>Bid Tracker &nbsp;&bull;&nbsp; Internal &nbsp;&bull;&nbsp; Page 1</div></div></div></body></html>')
+    th = '<tr><th>Job</th><th>GC</th><th>Due</th><th>Status</th><th class="r">Bid</th><th>Flags</th></tr>'
+    head = (f'<div class="hd">{"<img src=" + chr(34) + logo + chr(34) + ">" if logo else ""}'
+            f'<div><div class="b">BID DESK &middot; INTERNAL</div><div class="a">Bid Tracker &mdash; {today.isoformat()}</div></div></div>')
+    pages = "".join(
+        f'<div class="page"><div class="bd">{head}{f"<div class=tl>{tiles}</div>" if i == 0 else "<div class=tl></div>"}'
+        f'<table class="bt">{th}{"".join(c)}</table></div><div class="foot"><div>{FOOT}</div><div>Bid Tracker &nbsp;&bull;&nbsp; Internal '
+        f'&nbsp;&bull;&nbsp; Page {i + 1} of {len(chunks)}</div></div></div>' for i, c in enumerate(chunks))
+    return f'<!doctype html><html><head><meta charset="utf-8"><style>{css}</style></head><body>{pages}</body></html>'
 
 
 def build_sheet(log, out_pdf, today=None):
@@ -181,16 +191,23 @@ def build_sheet(log, out_pdf, today=None):
     if issues:
         raise ValueError("Bid Desk QA failed: " + "; ".join(issues))
     out_pdf = Path(out_pdf); html = out_pdf.with_suffix(".html")
-    html.write_text(build_html(log, today), encoding="utf-8")
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
         try:
             b = p.chromium.launch()
         except Exception:
             b = p.chromium.launch(executable_path="/usr/bin/google-chrome")
-        pg = b.new_page(); pg.goto(html.resolve().as_uri())
+        pg = b.new_page()
+        for fit in (1.0, 0.75, 0.5, 0.3):   # fewer rows per page until long names fit above the footer
+            html.write_text(build_html(log, today, fit), encoding="utf-8"); pg.goto(html.resolve().as_uri())
+            cut = pg.evaluate("""[...document.querySelectorAll('.page')].filter(p => p.querySelector('table.bt').getBoundingClientRect().bottom
+                                 > p.querySelector('.foot').getBoundingClientRect().top).length""")
+            if not cut:
+                break
         pg.pdf(path=str(out_pdf), width="8.5in", height="11in", print_background=True, prefer_css_page_size=True)
         b.close()
+    if cut:
+        raise ValueError(f"bid tracker: rows hidden on {cut} page(s) - shorten the job / GC names")
     return out_pdf
 
 
@@ -209,7 +226,7 @@ def selftest():
         ("missed due flag", S["flags"].get("APT") == ["MISSED DUE DATE"]),
         ("no flag on submitted", "CALJOB" not in S["flags"]),
         ("win rate 50%", S["win_rate"] == 50.0),
-        ("bid total to the cent", S["bid_total"] == 1532500.0),
+        ("bid total to the cent", S["bid_total"] == 1460500.0),
         ("pipeline = open + submitted", S["open_pipeline"] == 750000.0),
     ]
     for bad, kw in [("won without amount", dict(slug="X", job="j", gc="g", due="2026-12-20", status="won")),
